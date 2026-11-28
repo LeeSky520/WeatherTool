@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weather Tool · Windows 桌面天气工作台</title>
+<meta name="description" content="Weather Tool 是一个原生 Windows 桌面天气工具：多城市工作区、7 天 / 24 小时预报、空气质量与预警、双城对比，支持 TXT / Excel / 离线 HTML 报告导出。">
+<meta property="og:title" content="Weather Tool · Windows 桌面天气工作台">
+<meta property="og:description" content="多城市工作区 · 未来预报 · 空气质量 · 双城对比 · TXT / Excel / HTML 一键导出">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://leeskY520.github.io/WeatherTool/images/hero.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%230b4a43'/><circle cx='46' cy='19' r='7' fill='%23FFD166'/><ellipse cx='30' cy='42' rx='18' ry='10' fill='%23EAF7F4'/><circle cx='24' cy='33' r='10' fill='%23EAF7F4'/><circle cx='37' cy='36' r='8' fill='%23EAF7F4'/></svg>">
+<style>
+  :root {
+    --ink: #0d2624;
+    --ink-soft: #3f5c58;
+    --muted: #6b8481;
+    --teal: #1F7A6B;
+    --teal-dark: #0b4a43;
+    --teal-deep: #072e2a;
+    --mint: #e8f4f1;
+    --line: #dfe9e6;
+    --bg: #f7faf9;
+    --card: #ffffff;
+    --radius: 16px;
+    --shadow: 0 18px 44px rgba(11, 74, 67, .10);
+    --maxw: 1180px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", "Microsoft YaHei UI", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--teal); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  img { max-width: 100%; display: block; }
+  .wrap { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
+
+  /* ---------- nav ---------- */
+  header.nav {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(7, 46, 42, .92);
+    backdrop-filter: saturate(160%) blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,.08);
+  }
+  .nav-inner { display: flex; align-items: center; gap: 28px; height: 64px; }
+  .brand { display: flex; align-items: center; gap: 10px; color: #fff; font-weight: 700; letter-spacing: .2px; }
+  .brand:hover { text-decoration: none; }
+  .brand svg { width: 30px; height: 30px; }
+  .nav-links { display: flex; gap: 22px; margin-left: auto; }
+  .nav-links a { color: rgba(255,255,255,.78); font-size: 14.5px; }
+  .nav-links a:hover { color: #fff; text-decoration: none; }
+  .nav-cta {
+    color: #072e2a !important; background: #6fe3c9; border-radius: 999px;
+    padding: 8px 16px; font-weight: 600; font-size: 14.5px;
+  }
+  .nav-cta:hover { background: #8ff0da; text-decoration: none; }
+
+  /* ---------- hero ---------- */
+  .hero {
+    position: relative; overflow: hidden; color: #fff;
+    background:
+      radial-gradient(900px 620px at 82% 6%, #1b7f70 0%, rgba(27,127,112,0) 62%),
+      linear-gradient(140deg, #072e2a 0%, #0b4a43 52%, #0d3a4d 100%);
+    padding: 76px 0 84px;
+  }
+  .hero::before {
+    content: ""; position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
+    background-size: 48px 48px;
+    -webkit-mask-image: radial-gradient(760px 520px at 26% 40%, #000 0%, transparent 76%);
+            mask-image: radial-gradient(760px 520px at 26% 40%, #000 0%, transparent 76%);
+  }
+  .hero-grid { position: relative; display: grid; grid-template-columns: 1.02fr 1.28fr; gap: 56px; align-items: center; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    border: 1px solid rgba(255,255,255,.24); background: rgba(255,255,255,.07);
+    padding: 6px 14px; border-radius: 999px; font-size: 13px; color: rgba(255,255,255,.86);
+  }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: #6fe3c9; box-shadow: 0 0 0 4px rgba(111,227,201,.18); }
+  h1 { font-size: clamp(36px, 4.2vw, 56px); line-height: 1.06; letter-spacing: -1.4px; margin: 22px 0 0; font-weight: 800; }
+  h1 span { color: #6fe3c9; }
+  .lede { margin: 20px 0 0; font-size: 17.5px; line-height: 1.75; color: rgba(255,255,255,.82); max-width: 520px; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 9px;
+    padding: 13px 22px; border-radius: 12px; font-weight: 650; font-size: 15px;
+    transition: transform .16s ease, box-shadow .16s ease, background .16s ease;
+  }
+  .btn:hover { text-decoration: none; transform: translateY(-1px); }
+  .btn-primary { background: #6fe3c9; color: #062a26; box-shadow: 0 12px 26px rgba(111,227,201,.26); }
+  .btn-primary:hover { background: #8bf0da; }
+  .btn-ghost { border: 1px solid rgba(255,255,255,.30); color: #fff; background: rgba(255,255,255,.05); }
+  .btn-ghost:hover { background: rgba(255,255,255,.12); }
+  .meta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  .chip {
+    font-size: 13px; color: rgba(255,255,255,.86); border: 1px solid rgba(255,255,255,.20);
+    background: rgba(255,255,255,.05); border-radius: 999px; padding: 7px 14px;
+  }
+  .shot {
+    border-radius: 18px; overflow: hidden;
+    border: 1px solid rgba(255,255,255,.24);
+    box-shadow: 0 40px 90px rgba(0,0,0,.55), 0 0 0 8px rgba(255,255,255,.04);
+  }
+  .shot img { width: 100%; }
+
+  /* ---------- sections ---------- */
+  section { padding: 84px 0; }
+  .section-head { max-width: 720px; margin-bottom: 40px; }
+  .kicker { font-size: 13px; letter-spacing: 2.4px; text-transform: uppercase; color: var(--teal); font-weight: 700; }
+  h2 { font-size: clamp(28px, 3.4vw, 40px); letter-spacing: -1px; margin: 12px 0 0; font-weight: 800; }
+  .sub { margin: 14px 0 0; color: var(--ink-soft); font-size: 16px; line-height: 1.8; }
+
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 26px 24px; box-shadow: 0 1px 0 rgba(13,38,36,.02);
+    transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+  }
+  .card:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: #c9ded9; }
+  .icon {
+    width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center;
+    background: var(--mint); color: var(--teal-dark); margin-bottom: 16px;
+  }
+  .icon svg { width: 22px; height: 22px; }
+  .card h3 { margin: 0 0 8px; font-size: 17px; letter-spacing: -.2px; }
+  .card p { margin: 0; color: var(--ink-soft); font-size: 14.5px; line-height: 1.75; }
+
+  .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; align-items: start; }
+  figure { margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  figure img { width: 100%; border-bottom: 1px solid var(--line); }
+  figcaption { padding: 16px 20px; font-size: 14px; color: var(--ink-soft); }
+  figcaption b { color: var(--ink); display: block; font-size: 15px; margin-bottom: 4px; }
+
+  .report { display: grid; grid-template-columns: .92fr 1.08fr; gap: 48px; align-items: center; }
+  .report ul { margin: 22px 0 0; padding: 0; list-style: none; }
+  .report li { display: flex; gap: 11px; padding: 9px 0; color: var(--ink-soft); font-size: 15px; line-height: 1.7; }
+  .report li::before { content: ""; flex: none; width: 8px; height: 8px; margin-top: 9px; border-radius: 50%; background: var(--teal); }
+  .report-shot { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); box-shadow: var(--shadow); }
+
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .step { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
+  .step .num {
+    width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center;
+    background: var(--teal-dark); color: #fff; font-weight: 700; font-size: 14px; margin-bottom: 14px;
+  }
+  .step h3 { margin: 0 0 8px; font-size: 16px; }
+  .step p { margin: 0; color: var(--ink-soft); font-size: 14.5px; line-height: 1.75; }
+  code {
+    font-family: "Cascadia Code", Consolas, "Courier New", monospace;
+    background: #eef5f3; border: 1px solid #dbe9e5; border-radius: 6px;
+    padding: 1px 6px; font-size: 13px; color: #0b4a43;
+  }
+
+  .band {
+    color: #fff; text-align: center;
+    background:
+      radial-gradient(700px 420px at 50% 0%, rgba(111,227,201,.22) 0%, rgba(111,227,201,0) 70%),
+      linear-gradient(140deg, #072e2a 0%, #0b4a43 60%, #0d3a4d 100%);
+    padding: 74px 0;
+  }
+  .band h2 { margin-top: 0; }
+  .band p { color: rgba(255,255,255,.78); max-width: 640px; margin: 14px auto 0; line-height: 1.8; }
+  .band .cta-row { justify-content: center; }
+
+  footer { background: #062622; color: rgba(255,255,255,.62); padding: 46px 0; font-size: 14px; }
+  .foot { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: space-between; }
+  .foot-links { display: flex; flex-wrap: wrap; gap: 20px; }
+  footer a { color: rgba(255,255,255,.78); }
+  footer a:hover { color: #fff; }
+
+  @media (max-width: 980px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+    .cards, .steps { grid-template-columns: repeat(2, 1fr); }
+    .report { grid-template-columns: 1fr; gap: 30px; }
+  }
+  @media (max-width: 640px) {
+    section { padding: 60px 0; }
+    .nav-links { display: none; }
+    .cards, .steps, .gallery { grid-template-columns: 1fr; }
+    .hero { padding: 52px 0 60px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="16" fill="#0f5a51"/>
+        <circle cx="46" cy="19" r="7" fill="#FFD166"/>
+        <ellipse cx="30" cy="43" rx="18" ry="9" fill="#EAF7F4"/>
+        <circle cx="23" cy="33" r="10" fill="#EAF7F4"/>
+        <circle cx="37" cy="36" r="8" fill="#EAF7F4"/>
+      </svg>
+      Weather Tool
+    </a>
+    <nav class="nav-links">
+      <a href="#features">功能</a>
+      <a href="#shots">截图</a>
+      <a href="#report">报告</a>
+      <a href="#start">快速开始</a>
+      <a class="nav-cta" href="https://github.com/LeeSky520/WeatherTool/releases/latest">下载</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span>v1.0.0 已发布 · Windows 10 / 11</span>
+        <h1>把城市的天气<br>放进同一个<span>工作区</span></h1>
+        <p class="lede">一次查询多座城市，并排对比天气、空气质量与预警，然后导出成 TXT、Excel 或一份可以离线打开的 HTML 报告。没有账号，没有广告，没有遥测。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/LeeSky520/WeatherTool/releases/latest">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6 11 6 6 6-6"/><path d="M5 21h14"/></svg>
+            下载 Windows 版
+          </a>
+          <a class="btn btn-ghost" href="https://github.com/LeeSky520/WeatherTool">
+            <svg width="17" height="17" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+            查看源码
+          </a>
+        </div>
+        <div class="meta-row">
+          <span class="chip">.NET Framework 4.8</span>
+          <span class="chip">AGPL-3.0</span>
+          <span class="chip">UAPI 数据源</span>
+          <span class="chip">单文件免安装</span>
+        </div>
+      </div>
+      <div class="shot"><img src="images/app-overview.png" alt="Weather Tool 主界面：城市工作区与当前天气概览"></div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Features</div>
+        <h2>为一个「看天气」的动作设计</h2>
+        <p class="sub">不做信息流，不做推荐，只把查询、对比、导出这三件事做顺。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg></div>
+          <h3>多城市工作区</h3>
+          <p>最多保存 100 座城市，勾选后一键批量查询；结果留在本地缓存里，下次打开直接可见。</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg></div>
+          <h3>7 天 / 24 小时预报</h3>
+          <p>逐日最高最低、日出日落、紫外线，加上逐时温度、体感、湿度、降水概率与能见度。</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h10a4 4 0 1 0-3.5-6"/><path d="M4 14h13a4 4 0 1 1-3.5 6"/><path d="M4 20h7"/></svg></div>
+          <h3>空气与预警</h3>
+          <p>AQI、PM2.5、PM10、臭氧等分项指标，以及气象预警与生活指数，一并抓取展示。</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M5 8h4M5 16h4M15 8h4M15 16h4"/></svg></div>
+          <h3>双城对比</h3>
+          <p>任意两座城市逐项并排，自动计算 B − A 差值；不可相减的指标不会硬凑数字。</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></div>
+          <h3>三种导出</h3>
+          <p>TXT 发聊天、Excel 做二次统计、独立离线 HTML 报告带温度走势图，双击就能在浏览器打开。</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3>密钥留在本机</h3>
+          <p>API Key 用 Windows DPAPI 按当前用户加密，不写入源码、EXE、ZIP 或任何导出的报告。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="shots" style="background:#fff; border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Screenshots</div>
+        <h2>实际运行的样子</h2>
+        <p class="sub">以下截图来自程序本身，使用 UAPI 真实返回的数据（北京 / 沈阳）。</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <a href="images/app-overview.png"><img src="images/app-overview.png" alt="概览页"></a>
+          <figcaption><b>概览</b>当前天气、体感、湿度、降水与各指标的口径说明。</figcaption>
+        </figure>
+        <figure>
+          <a href="images/app-forecast.png"><img src="images/app-forecast.png" alt="未来预报页"></a>
+          <figcaption><b>未来预报</b>逐日预报与 24 小时逐时表格，当地时间与 UTC 双栏对照。</figcaption>
+        </figure>
+        <figure>
+          <a href="images/app-compare.png"><img src="images/app-compare.png" alt="双城对比页"></a>
+          <figcaption><b>双城对比</b>两城指标并排，自动给出差值，并标注各自的数据时间。</figcaption>
+        </figure>
+        <figure>
+          <a href="images/report.png"><img src="images/report-preview.png" alt="离线 HTML 报告"></a>
+          <figcaption><b>离线报告</b>导出的 HTML 自带样式、对比表与温度走势图，无需联网。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="report">
+    <div class="wrap report">
+      <div>
+        <div class="kicker">Export</div>
+        <h2>一份能直接发出去的报告</h2>
+        <p class="sub">勾选城市后导出，报告里会保留数据时间与时区，避免把不同时刻的数字当成同时刻比较。</p>
+        <ul>
+          <li>TXT：天气摘要 + 完整预报 + 接口附加详情</li>
+          <li>Excel：当前天气、7 天、24 小时、双城对比、UTC 逐小时对齐</li>
+          <li>HTML：概览卡片、双城对比表、24 小时温度走势图，单文件离线可读</li>
+          <li>缺失值统一显示 <code>—</code>，不补零、不造数</li>
+        </ul>
+      </div>
+      <div class="report-shot"><img src="images/report-preview.png" alt="Weather Tool 导出的离线 HTML 报告"></div>
+    </div>
+  </section>
+
+  <section id="start" style="background:#fff; border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Get started</div>
+        <h2>三步开始使用</h2>
+        <p class="sub">系统要求：Windows 10 / 11，.NET Framework 4.8（Windows 10 1903 及以上默认自带）。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>下载并解压</h3>
+          <p>在 <a href="https://github.com/LeeSky520/WeatherTool/releases/latest">Releases</a> 下载 <code>WeatherTool-v1.0.0.zip</code>，解压到任意目录。</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>运行并填入 Key</h3>
+          <p>双击 <code>WeatherTool.exe</code>，点击右上角「API 设置」，粘贴在 <a href="https://uapis.cn">UAPI</a> 获取的 Key。</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>搜索城市开始查询</h3>
+          <p>输入城市名加入工作区，勾选后「查询选中城市」，需要时导出 TXT / Excel / HTML。</p>
+        </div>
+      </div>
+      <p class="sub" style="margin-top:22px;">程序未做代码签名，首次运行若出现「Windows 已保护你的电脑」，点击「更多信息 → 仍要运行」即可；也可以从源码自行构建。</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2>现在就可以开始</h2>
+      <p>v1.0.0 是首个公开发布版本。遇到问题欢迎在 GitHub 上反馈，也欢迎提交 Pull Request。</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/LeeSky520/WeatherTool/releases/latest">下载 Weather Tool</a>
+        <a class="btn btn-ghost" href="https://github.com/LeeSky520/WeatherTool#readme">阅读文档</a>
+        <a class="btn btn-ghost" href="https://github.com/LeeSky520/WeatherTool/issues">反馈问题</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>© 2026 LeeSky520 · 基于 AGPL-3.0 发布 · 数据来自 UAPI</div>
+    <div class="foot-links">
+      <a href="https://github.com/LeeSky520/WeatherTool">GitHub</a>
+      <a href="https://github.com/LeeSky520/WeatherTool/releases">Releases</a>
+      <a href="https://github.com/LeeSky520/WeatherTool/blob/master/CHANGELOG.md">Changelog</a>
+      <a href="https://github.com/LeeSky520/WeatherTool/blob/master/CONTRIBUTING.md">贡献指南</a>
+      <a href="https://github.com/LeeSky520/WeatherTool/blob/master/SECURITY.md">安全策略</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
