@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/LeeSky520/WeatherTool/actions/workflows/build.yml"><img alt="Build" src="https://github.com/LeeSky520/WeatherTool/actions/workflows/build.yml/badge.svg"></a>
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D4?logo=windows&logoColor=white">
   <img alt=".NET" src="https://img.shields.io/badge/.NET%20Framework-4.8-512BD4?logo=dotnet&logoColor=white">
   <img alt="License" src="https://img.shields.io/badge/license-AGPL--3.0-1F7A6B">
@@ -74,8 +75,11 @@
 WeatherTool-v1.0.0/
 ├── WeatherTool.exe
 ├── WeatherTool.exe.config
-└── README.txt
+├── README.txt
+└── LICENSE
 ```
+
+> Release 页面另附 `SHA256SUMS.txt`，可用 `certutil -hashfile WeatherTool.exe SHA256` 校验下载是否完整。
 
 双击 `WeatherTool.exe` 即可运行。
 
