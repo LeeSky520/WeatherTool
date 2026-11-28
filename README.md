@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/LeeSky520/WeatherTool/actions/workflows/build.yml"><img alt="Build" src="https://github.com/LeeSky520/WeatherTool/actions/workflows/build.yml/badge.svg"></a>
+  <a href="https://leesky520.github.io/WeatherTool/"><img alt="Website" src="https://img.shields.io/badge/website-在线主页-1F7A6B"></a>
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D4?logo=windows&logoColor=white">
   <img alt=".NET" src="https://img.shields.io/badge/.NET%20Framework-4.8-512BD4?logo=dotnet&logoColor=white">
   <img alt="License" src="https://img.shields.io/badge/license-AGPL--3.0-1F7A6B">
