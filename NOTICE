@@ -1,0 +1,21 @@
+Weather Tool
+Copyright (C) 2026 LeeSky520
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Affero General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU Affero General Public License for more details.
+
+You should have received a copy of the GNU Affero General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+---
+
+Weather Tool 是独立的桌面客户端，不包含 UAPI 服务端代码；天气与行政区数据
+由 UAPI（https://uapis.cn）提供，其归属与使用条款见该服务。仓库中的示例报告
+（examples/）由程序本身生成，仅用于展示输出格式。

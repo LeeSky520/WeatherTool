@@ -252,7 +252,7 @@ DPAPI 加密与 Windows 用户绑定，复制程序不会带走 Key。请在新�
 
 ## 许可证
 
-本项目基于 [GNU Affero General Public License v3.0](LICENSE) 发布。
+本项目基于 [GNU Affero General Public License v3.0](LICENSE) 发布，版权归 LeeSky520 所有，完整声明见 [NOTICE](NOTICE)。
 
 你可以自由使用、修改和分发本软件，但分发衍生作品（包括以网络服务形式提供）时必须同样以 AGPL-3.0 开放源代码，并保留版权与许可声明。
 
