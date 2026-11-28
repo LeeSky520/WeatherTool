@@ -1,0 +1,2537 @@
+﻿WEATHER TOOL | 天气详细报告
+报告生成：2026-10-09 10:23:08 +08:00
+天气与行政区来源：UAPI (https://uapis.cn/)。额度、免费规则及服务条款以 UAPI 账户为准。更新时间保留接口原文；不同平台可能存在地区、站点、更新时间及统计口径差异。预报仅供参考，安全决策以当地官方预警为准。
+缺失数据以 — 表示。天气时间、日出/日落均为城市当地时间；查询时间为本机时间并附偏移。
+
+【双城市对比：北京市 · 中国 / 北京市 VS 沈阳市 · 中国 / 辽宁省】
+指标	北京市	沈阳市	差值（第二城市－第一城市）
+天气	中度霾	晴
+风向 / 风力	东北风 2级	南风 4级
+温度 (°C)	18	21	3
+体感温度 (°C)	18	17	-1
+相对湿度 (%)	64	50	-14
+降水量（接口口径） (mm)	0	0	0
+云量 (%)	71	13	-58
+气压（接口未细分口径） (hPa)	1018	1016	-2
+能见度 (km)	3.8	30	26.2
+紫外线指数	4	4	0
+风速（如接口提供） (km/h)	—	—	—
+空气质量指数	110	53	-57
+AQI 等级	3	2	-1
+PM2.5 (μg/m³)	71	33	-38
+PM10 (μg/m³)	110	54	-56
+臭氧 O3 (μg/m³)	64	89	25
+二氧化氮 NO2 (μg/m³)	40	29	-11
+二氧化硫 SO2 (μg/m³)	4	17	13
+一氧化碳 CO (mg/m³)	—	—	—
+注意：当前天气为各自接口更新时间，并非保证同一时刻。逐小时对比按 UTC 对齐。
+
+========================================================================
+北京市 · 中国 / 北京市
+坐标：39.90418, 116.40739
+时区：Asia/Shanghai / UTC 偏移 +08:00
+数据状态：本次联网查询；查询时间：2026-10-09 10:23:08 +08:00
+天气更新时间（接口原文）：11 分钟前发布（城市当地时间）
+数据来源：UAPI；接口地区：北京 ；行政区编码：110000
+更新时间为接口原文；不把查询时刻当作观测时刻。不保证与中央气象台同站点、同时间、同统计口径。
+
+【当前天气】中度霾
+温度 (°C)：18
+体感温度 (°C)：18
+相对湿度 (%)：64
+降水量（接口口径） (mm)：0
+云量 (%)：71
+气压（接口未细分口径） (hPa)：1018
+能见度 (km)：3.8
+紫外线指数：4
+风速（如接口提供） (km/h)：—
+空气质量指数：110
+AQI 等级：3
+PM2.5 (μg/m³)：71
+PM10 (μg/m³)：110
+臭氧 O3 (μg/m³)：64
+二氧化氮 NO2 (μg/m³)：40
+二氧化硫 SO2 (μg/m³)：4
+一氧化碳 CO (mg/m³)：—
+风向说明：东北风 2级
+空气质量等级：轻度污染；首要污染物：PM2.5
+出行提示（简单阈值建议）：请结合当地官方预警安排出行。
+
+【7 天预报】
+日期	天气	最高温度 (°C)	最低温度 (°C)	白天风速 (km/h)	相对湿度 (%)	降水量 (mm)	能见度 (km)	紫外线指数	日出（当地）	日落（当地）
+2026-10-09	多云 / 夜间 多云	24	13	—	46	0	—	4	06:18	17:45
+2026-10-10	多云 / 夜间 晴	26	14	—	42	0	—	4	06:19	17:44
+2026-10-11	多云 / 夜间 阴	25	16	—	50	0	—	4	06:20	17:42
+2026-10-12	小雨 / 夜间 多云	21	14	—	50	3	—	4	06:21	17:40
+2026-10-13	晴 / 夜间 晴	22	9	—	29	0	—	4	06:22	17:39
+2026-10-14	多云 / 夜间 多云	22	9	—	29	0	—	3	06:23	17:37
+2026-10-15	多云 / 夜间 多云	22	10	—	36	0	—	4	06:25	17:36
+
+【最多 24 小时预报（按接口实际返回）】
+当地时间	天气	温度 (°C)	体感温度 (°C)	相对湿度 (%)	降水概率 (%)	降水量 (mm)	能见度 (km)	风速 (km/h)	紫外线指数
+2026-10-09T10:05:08	中度霾	18	18	64	—	—	3.8	8	—
+2026-10-09T11:00:00	中度霾	18	18	41	0	0	11.1	3	—
+2026-10-09T12:00:00	晴	21	24	37	0	0	11.1	7	—
+2026-10-09T13:00:00	晴	22	24	33	0	0	11.1	7	—
+2026-10-09T14:00:00	晴	23	25	30	0	0	11.1	10	—
+2026-10-09T15:00:00	晴	24	25	28	0	0	11.1	10	—
+2026-10-09T16:00:00	晴	24	24	29	0	0	11.1	7	—
+2026-10-09T17:00:00	晴	23	23	31	0	0	11.1	7	—
+2026-10-09T18:00:00	多云	20	22	35	0	0	11.1	—	—
+2026-10-09T19:00:00	多云	19	20	40	0	0	11.1	—	—
+2026-10-09T20:00:00	多云	18	17	44	0	0	11.1	3	—
+2026-10-09T21:00:00	多云	18	17	49	0	0	11.1	3	—
+2026-10-09T22:00:00	多云	18	16	54	0	0	11.1	7	—
+2026-10-09T23:00:00	多云	17	16	58	0	0	11.1	7	—
+2026-10-10T00:00:00	多云	16	16	63	0	0	11.1	7	—
+2026-10-10T01:00:00	多云	16	16	65	0	0	11.1	7	—
+2026-10-10T02:00:00	多云	15	14	68	0	0	11.1	7	—
+2026-10-10T03:00:00	多云	14	13	72	0	0	11.1	7	—
+2026-10-10T04:00:00	多云	14	12	73	0	0	11.1	7	—
+2026-10-10T05:00:00	多云	14	12	74	0	0	11.1	7	—
+2026-10-10T06:00:00	多云	15	12	77	0	0	11.1	7	—
+2026-10-10T07:00:00	多云	16	13	78	0	0	11.1	10	—
+2026-10-10T08:00:00	晴	14	15	64	0	0	11.1	10	—
+2026-10-10T09:00:00	多云	16	18	39	0	0	11.1	9	—
+
+========================================================================
+沈阳市 · 中国 / 辽宁省
+坐标：41.67758, 123.46468
+时区：Asia/Shanghai / UTC 偏移 +08:00
+数据状态：本次联网查询；查询时间：2026-10-09 10:23:08 +08:00
+天气更新时间（接口原文）：11 分钟前发布（城市当地时间）
+数据来源：UAPI；接口地区：沈阳市 ；行政区编码：210100
+更新时间为接口原文；不把查询时刻当作观测时刻。不保证与中央气象台同站点、同时间、同统计口径。
+
+【当前天气】晴
+温度 (°C)：21
+体感温度 (°C)：17
+相对湿度 (%)：50
+降水量（接口口径） (mm)：0
+云量 (%)：13
+气压（接口未细分口径） (hPa)：1016
+能见度 (km)：30
+紫外线指数：4
+风速（如接口提供） (km/h)：—
+空气质量指数：53
+AQI 等级：2
+PM2.5 (μg/m³)：33
+PM10 (μg/m³)：54
+臭氧 O3 (μg/m³)：89
+二氧化氮 NO2 (μg/m³)：29
+二氧化硫 SO2 (μg/m³)：17
+一氧化碳 CO (mg/m³)：—
+风向说明：南风 4级
+空气质量等级：良；首要污染物：PM10
+出行提示（简单阈值建议）：请结合当地官方预警安排出行。
+
+【7 天预报】
+日期	天气	最高温度 (°C)	最低温度 (°C)	白天风速 (km/h)	相对湿度 (%)	降水量 (mm)	能见度 (km)	紫外线指数	日出（当地）	日落（当地）
+2026-10-09	晴 / 夜间 多云	27	9	—	61	0	—	4	05:52	17:16
+2026-10-10	多云 / 夜间 晴	23	8	—	69	0	—	3	05:53	17:14
+2026-10-11	晴 / 夜间 多云	24	11	—	68	0	—	4	05:54	17:13
+2026-10-12	多云 / 夜间 多云	25	9	—	61	0	—	3	05:55	17:11
+2026-10-13	多云 / 夜间 晴	17	2	—	54	0	—	3	05:56	17:09
+2026-10-14	晴 / 夜间 多云	18	7	—	43	0	—	4	05:57	17:08
+2026-10-15	雷阵雨 / 夜间 多云	20	8	—	53	1.4	—	3	05:58	17:06
+
+【最多 24 小时预报（按接口实际返回）】
+当地时间	天气	温度 (°C)	体感温度 (°C)	相对湿度 (%)	降水概率 (%)	降水量 (mm)	能见度 (km)	风速 (km/h)	紫外线指数
+2026-10-09T10:05:08	晴	21	17	50	—	—	30	27	—
+2026-10-09T11:00:00	晴	21	17	42	0	0	17.6	32	—
+2026-10-09T12:00:00	晴	21	24	36	0	0	22.6	32	—
+2026-10-09T13:00:00	晴	23	27	32	0	0	22.6	32	—
+2026-10-09T14:00:00	晴	24	27	29	0	0	17.6	32	—
+2026-10-09T15:00:00	晴	25	23	29	0	0	17.6	32	—
+2026-10-09T16:00:00	晴	27	22	32	0	0	17.6	32	—
+2026-10-09T17:00:00	晴	24	21	38	0	0	17.6	28	—
+2026-10-09T18:00:00	晴	20	17	44	0	0	17.6	28	—
+2026-10-09T19:00:00	晴	20	15	50	0	0	17.6	28	—
+2026-10-09T20:00:00	晴	16	13	56	0	0	17.6	28	—
+2026-10-09T21:00:00	多云	15	12	64	0	0	17.6	21	—
+2026-10-09T22:00:00	多云	15	11	70	0	0	17.6	14	—
+2026-10-09T23:00:00	多云	13	11	76	0	0	17.6	7	—
+2026-10-10T00:00:00	多云	13	10	81	0	0	17.6	7	—
+2026-10-10T01:00:00	多云	13	9	85	0	0	17.6	10	—
+2026-10-10T02:00:00	多云	13	8	87	0	0	17.6	10	—
+2026-10-10T03:00:00	多云	11	8	89	0	0	17.6	10	—
+2026-10-10T04:00:00	多云	10	7	89	0	0	17.6	7	—
+2026-10-10T05:00:00	多云	9	7	90	0	0	17.6	7	—
+2026-10-10T06:00:00	多云	9	8	95	0	0	17.6	10	—
+2026-10-10T07:00:00	多云	9	10	83	0	0	17.6	10	—
+2026-10-10T08:00:00	多云	8	12	73	0	0	17.6	10	—
+2026-10-10T09:00:00	多云	8	15	30	0	0	17.6	16	—
+
+【UAPI 全部附加详情：北京市 · 中国 / 北京市】
+模块	字段	返回值
+逐日预报 2026-10-09	date	2026-10-09
+逐日预报 2026-10-09	week	星期五
+逐日预报 2026-10-09	temp_max	24
+逐日预报 2026-10-09	temp_min	13
+逐日预报 2026-10-09	weather_day	多云
+逐日预报 2026-10-09	weather_night	多云
+逐日预报 2026-10-09	wind_dir_day	东北风
+逐日预报 2026-10-09	wind_dir_night	东北风
+逐日预报 2026-10-09	wind_scale_day	2级
+逐日预报 2026-10-09	wind_scale_night	2级
+逐日预报 2026-10-09	humidity	46
+逐日预报 2026-10-09	precip	0
+逐日预报 2026-10-09	pop	0
+逐日预报 2026-10-09	cloud	71
+逐日预报 2026-10-09	uv_index	4
+逐日预报 2026-10-09	sunrise	06:18
+逐日预报 2026-10-09	sunset	17:45
+逐日预报 2026-10-10	date	2026-10-10
+逐日预报 2026-10-10	week	星期六
+逐日预报 2026-10-10	temp_max	26
+逐日预报 2026-10-10	temp_min	14
+逐日预报 2026-10-10	weather_day	多云
+逐日预报 2026-10-10	weather_night	晴
+逐日预报 2026-10-10	wind_dir_day	东北风
+逐日预报 2026-10-10	wind_dir_night	东北风
+逐日预报 2026-10-10	wind_scale_day	2级
+逐日预报 2026-10-10	wind_scale_night	2级
+逐日预报 2026-10-10	humidity	42
+逐日预报 2026-10-10	precip	0
+逐日预报 2026-10-10	pop	0
+逐日预报 2026-10-10	cloud	71
+逐日预报 2026-10-10	uv_index	4
+逐日预报 2026-10-10	sunrise	06:19
+逐日预报 2026-10-10	sunset	17:44
+逐日预报 2026-10-11	date	2026-10-11
+逐日预报 2026-10-11	week	星期日
+逐日预报 2026-10-11	temp_max	25
+逐日预报 2026-10-11	temp_min	16
+逐日预报 2026-10-11	weather_day	多云
+逐日预报 2026-10-11	weather_night	阴
+逐日预报 2026-10-11	wind_dir_day	东北风
+逐日预报 2026-10-11	wind_dir_night	东北风
+逐日预报 2026-10-11	wind_scale_day	2级
+逐日预报 2026-10-11	wind_scale_night	2级
+逐日预报 2026-10-11	humidity	50
+逐日预报 2026-10-11	precip	0
+逐日预报 2026-10-11	pop	0
+逐日预报 2026-10-11	cloud	71
+逐日预报 2026-10-11	uv_index	4
+逐日预报 2026-10-11	sunrise	06:20
+逐日预报 2026-10-11	sunset	17:42
+逐日预报 2026-10-12	date	2026-10-12
+逐日预报 2026-10-12	week	星期一
+逐日预报 2026-10-12	temp_max	21
+逐日预报 2026-10-12	temp_min	14
+逐日预报 2026-10-12	weather_day	小雨
+逐日预报 2026-10-12	weather_night	多云
+逐日预报 2026-10-12	wind_dir_day	东北风
+逐日预报 2026-10-12	wind_dir_night	东北风
+逐日预报 2026-10-12	wind_scale_day	2级
+逐日预报 2026-10-12	wind_scale_night	2级
+逐日预报 2026-10-12	humidity	50
+逐日预报 2026-10-12	precip	3
+逐日预报 2026-10-12	pop	60
+逐日预报 2026-10-12	cloud	95
+逐日预报 2026-10-12	uv_index	4
+逐日预报 2026-10-12	sunrise	06:21
+逐日预报 2026-10-12	sunset	17:40
+逐日预报 2026-10-13	date	2026-10-13
+逐日预报 2026-10-13	week	星期二
+逐日预报 2026-10-13	temp_max	22
+逐日预报 2026-10-13	temp_min	9
+逐日预报 2026-10-13	weather_day	晴
+逐日预报 2026-10-13	weather_night	晴
+逐日预报 2026-10-13	wind_dir_day	东北风
+逐日预报 2026-10-13	wind_dir_night	东北风
+逐日预报 2026-10-13	wind_scale_day	3级
+逐日预报 2026-10-13	wind_scale_night	3级
+逐日预报 2026-10-13	humidity	29
+逐日预报 2026-10-13	precip	0
+逐日预报 2026-10-13	pop	0
+逐日预报 2026-10-13	cloud	13
+逐日预报 2026-10-13	uv_index	4
+逐日预报 2026-10-13	sunrise	06:22
+逐日预报 2026-10-13	sunset	17:39
+逐日预报 2026-10-14	date	2026-10-14
+逐日预报 2026-10-14	week	星期三
+逐日预报 2026-10-14	temp_max	22
+逐日预报 2026-10-14	temp_min	9
+逐日预报 2026-10-14	weather_day	多云
+逐日预报 2026-10-14	weather_night	多云
+逐日预报 2026-10-14	wind_dir_day	东北风
+逐日预报 2026-10-14	wind_dir_night	东北风
+逐日预报 2026-10-14	wind_scale_day	2级
+逐日预报 2026-10-14	wind_scale_night	2级
+逐日预报 2026-10-14	humidity	29
+逐日预报 2026-10-14	precip	0
+逐日预报 2026-10-14	pop	0
+逐日预报 2026-10-14	cloud	71
+逐日预报 2026-10-14	uv_index	3
+逐日预报 2026-10-14	sunrise	06:23
+逐日预报 2026-10-14	sunset	17:37
+逐日预报 2026-10-15	date	2026-10-15
+逐日预报 2026-10-15	week	星期四
+逐日预报 2026-10-15	temp_max	22
+逐日预报 2026-10-15	temp_min	10
+逐日预报 2026-10-15	weather_day	多云
+逐日预报 2026-10-15	weather_night	多云
+逐日预报 2026-10-15	wind_dir_day	东北风
+逐日预报 2026-10-15	wind_dir_night	东北风
+逐日预报 2026-10-15	wind_scale_day	2级
+逐日预报 2026-10-15	wind_scale_night	2级
+逐日预报 2026-10-15	humidity	36
+逐日预报 2026-10-15	precip	0
+逐日预报 2026-10-15	pop	0
+逐日预报 2026-10-15	cloud	71
+逐日预报 2026-10-15	uv_index	4
+逐日预报 2026-10-15	sunrise	06:25
+逐日预报 2026-10-15	sunset	17:36
+逐小时 2026-10-09 10:05:08	time	2026-10-09 10:05:08
+逐小时 2026-10-09 10:05:08	temperature	18
+逐小时 2026-10-09 10:05:08	weather	中度霾
+逐小时 2026-10-09 10:05:08	wind_direction	东北风
+逐小时 2026-10-09 10:05:08	wind_speed	8
+逐小时 2026-10-09 10:05:08	wind_scale	2级
+逐小时 2026-10-09 10:05:08	humidity	64
+逐小时 2026-10-09 10:05:08	feels_like	18
+逐小时 2026-10-09 10:05:08	visibility	3.8
+逐小时 2026-10-09 11:00:00	time	2026-10-09 11:00:00
+逐小时 2026-10-09 11:00:00	temperature	18
+逐小时 2026-10-09 11:00:00	weather	中度霾
+逐小时 2026-10-09 11:00:00	wind_direction	南风
+逐小时 2026-10-09 11:00:00	wind_speed	3
+逐小时 2026-10-09 11:00:00	wind_scale	1级
+逐小时 2026-10-09 11:00:00	humidity	41
+逐小时 2026-10-09 11:00:00	precip	0
+逐小时 2026-10-09 11:00:00	feels_like	18
+逐小时 2026-10-09 11:00:00	visibility	11.1
+逐小时 2026-10-09 11:00:00	pop	0
+逐小时 2026-10-09 12:00:00	time	2026-10-09 12:00:00
+逐小时 2026-10-09 12:00:00	temperature	21
+逐小时 2026-10-09 12:00:00	weather	晴
+逐小时 2026-10-09 12:00:00	wind_direction	南风
+逐小时 2026-10-09 12:00:00	wind_speed	7
+逐小时 2026-10-09 12:00:00	wind_scale	2级
+逐小时 2026-10-09 12:00:00	humidity	37
+逐小时 2026-10-09 12:00:00	precip	0
+逐小时 2026-10-09 12:00:00	feels_like	24
+逐小时 2026-10-09 12:00:00	visibility	11.1
+逐小时 2026-10-09 12:00:00	pop	0
+逐小时 2026-10-09 13:00:00	time	2026-10-09 13:00:00
+逐小时 2026-10-09 13:00:00	temperature	22
+逐小时 2026-10-09 13:00:00	weather	晴
+逐小时 2026-10-09 13:00:00	wind_direction	南风
+逐小时 2026-10-09 13:00:00	wind_speed	7
+逐小时 2026-10-09 13:00:00	wind_scale	2级
+逐小时 2026-10-09 13:00:00	humidity	33
+逐小时 2026-10-09 13:00:00	precip	0
+逐小时 2026-10-09 13:00:00	feels_like	24
+逐小时 2026-10-09 13:00:00	visibility	11.1
+逐小时 2026-10-09 13:00:00	pop	0
+逐小时 2026-10-09 14:00:00	time	2026-10-09 14:00:00
+逐小时 2026-10-09 14:00:00	temperature	23
+逐小时 2026-10-09 14:00:00	weather	晴
+逐小时 2026-10-09 14:00:00	wind_direction	南风
+逐小时 2026-10-09 14:00:00	wind_speed	10
+逐小时 2026-10-09 14:00:00	wind_scale	2级
+逐小时 2026-10-09 14:00:00	humidity	30
+逐小时 2026-10-09 14:00:00	precip	0
+逐小时 2026-10-09 14:00:00	feels_like	25
+逐小时 2026-10-09 14:00:00	visibility	11.1
+逐小时 2026-10-09 14:00:00	pop	0
+逐小时 2026-10-09 15:00:00	time	2026-10-09 15:00:00
+逐小时 2026-10-09 15:00:00	temperature	24
+逐小时 2026-10-09 15:00:00	weather	晴
+逐小时 2026-10-09 15:00:00	wind_direction	南风
+逐小时 2026-10-09 15:00:00	wind_speed	10
+逐小时 2026-10-09 15:00:00	wind_scale	2级
+逐小时 2026-10-09 15:00:00	humidity	28
+逐小时 2026-10-09 15:00:00	precip	0
+逐小时 2026-10-09 15:00:00	feels_like	25
+逐小时 2026-10-09 15:00:00	visibility	11.1
+逐小时 2026-10-09 15:00:00	pop	0
+逐小时 2026-10-09 16:00:00	time	2026-10-09 16:00:00
+逐小时 2026-10-09 16:00:00	temperature	24
+逐小时 2026-10-09 16:00:00	weather	晴
+逐小时 2026-10-09 16:00:00	wind_direction	南风
+逐小时 2026-10-09 16:00:00	wind_speed	7
+逐小时 2026-10-09 16:00:00	wind_scale	2级
+逐小时 2026-10-09 16:00:00	humidity	29
+逐小时 2026-10-09 16:00:00	precip	0
+逐小时 2026-10-09 16:00:00	feels_like	24
+逐小时 2026-10-09 16:00:00	visibility	11.1
+逐小时 2026-10-09 16:00:00	pop	0
+逐小时 2026-10-09 17:00:00	time	2026-10-09 17:00:00
+逐小时 2026-10-09 17:00:00	temperature	23
+逐小时 2026-10-09 17:00:00	weather	晴
+逐小时 2026-10-09 17:00:00	wind_direction	南风
+逐小时 2026-10-09 17:00:00	wind_speed	7
+逐小时 2026-10-09 17:00:00	wind_scale	2级
+逐小时 2026-10-09 17:00:00	humidity	31
+逐小时 2026-10-09 17:00:00	precip	0
+逐小时 2026-10-09 17:00:00	feels_like	23
+逐小时 2026-10-09 17:00:00	visibility	11.1
+逐小时 2026-10-09 17:00:00	pop	0
+逐小时 2026-10-09 18:00:00	time	2026-10-09 18:00:00
+逐小时 2026-10-09 18:00:00	temperature	20
+逐小时 2026-10-09 18:00:00	weather	多云
+逐小时 2026-10-09 18:00:00	wind_direction	南风
+逐小时 2026-10-09 18:00:00	humidity	35
+逐小时 2026-10-09 18:00:00	precip	0
+逐小时 2026-10-09 18:00:00	feels_like	22
+逐小时 2026-10-09 18:00:00	visibility	11.1
+逐小时 2026-10-09 18:00:00	pop	0
+逐小时 2026-10-09 19:00:00	time	2026-10-09 19:00:00
+逐小时 2026-10-09 19:00:00	temperature	19
+逐小时 2026-10-09 19:00:00	weather	多云
+逐小时 2026-10-09 19:00:00	wind_direction	南风
+逐小时 2026-10-09 19:00:00	humidity	40
+逐小时 2026-10-09 19:00:00	precip	0
+逐小时 2026-10-09 19:00:00	feels_like	20
+逐小时 2026-10-09 19:00:00	visibility	11.1
+逐小时 2026-10-09 19:00:00	pop	0
+逐小时 2026-10-09 20:00:00	time	2026-10-09 20:00:00
+逐小时 2026-10-09 20:00:00	temperature	18
+逐小时 2026-10-09 20:00:00	weather	多云
+逐小时 2026-10-09 20:00:00	wind_direction	南风
+逐小时 2026-10-09 20:00:00	wind_speed	3
+逐小时 2026-10-09 20:00:00	wind_scale	1级
+逐小时 2026-10-09 20:00:00	humidity	44
+逐小时 2026-10-09 20:00:00	precip	0
+逐小时 2026-10-09 20:00:00	feels_like	17
+逐小时 2026-10-09 20:00:00	visibility	11.1
+逐小时 2026-10-09 20:00:00	pop	0
+逐小时 2026-10-09 21:00:00	time	2026-10-09 21:00:00
+逐小时 2026-10-09 21:00:00	temperature	18
+逐小时 2026-10-09 21:00:00	weather	多云
+逐小时 2026-10-09 21:00:00	wind_direction	南风
+逐小时 2026-10-09 21:00:00	wind_speed	3
+逐小时 2026-10-09 21:00:00	wind_scale	1级
+逐小时 2026-10-09 21:00:00	humidity	49
+逐小时 2026-10-09 21:00:00	precip	0
+逐小时 2026-10-09 21:00:00	feels_like	17
+逐小时 2026-10-09 21:00:00	visibility	11.1
+逐小时 2026-10-09 21:00:00	pop	0
+逐小时 2026-10-09 22:00:00	time	2026-10-09 22:00:00
+逐小时 2026-10-09 22:00:00	temperature	18
+逐小时 2026-10-09 22:00:00	weather	多云
+逐小时 2026-10-09 22:00:00	wind_direction	南风
+逐小时 2026-10-09 22:00:00	wind_speed	7
+逐小时 2026-10-09 22:00:00	wind_scale	2级
+逐小时 2026-10-09 22:00:00	humidity	54
+逐小时 2026-10-09 22:00:00	precip	0
+逐小时 2026-10-09 22:00:00	feels_like	16
+逐小时 2026-10-09 22:00:00	visibility	11.1
+逐小时 2026-10-09 22:00:00	pop	0
+逐小时 2026-10-09 23:00:00	time	2026-10-09 23:00:00
+逐小时 2026-10-09 23:00:00	temperature	17
+逐小时 2026-10-09 23:00:00	weather	多云
+逐小时 2026-10-09 23:00:00	wind_direction	南风
+逐小时 2026-10-09 23:00:00	wind_speed	7
+逐小时 2026-10-09 23:00:00	wind_scale	2级
+逐小时 2026-10-09 23:00:00	humidity	58
+逐小时 2026-10-09 23:00:00	precip	0
+逐小时 2026-10-09 23:00:00	feels_like	16
+逐小时 2026-10-09 23:00:00	visibility	11.1
+逐小时 2026-10-09 23:00:00	pop	0
+逐小时 2026-10-10 00:00:00	time	2026-10-10 00:00:00
+逐小时 2026-10-10 00:00:00	temperature	16
+逐小时 2026-10-10 00:00:00	weather	多云
+逐小时 2026-10-10 00:00:00	wind_direction	南风
+逐小时 2026-10-10 00:00:00	wind_speed	7
+逐小时 2026-10-10 00:00:00	wind_scale	2级
+逐小时 2026-10-10 00:00:00	humidity	63
+逐小时 2026-10-10 00:00:00	precip	0
+逐小时 2026-10-10 00:00:00	feels_like	16
+逐小时 2026-10-10 00:00:00	visibility	11.1
+逐小时 2026-10-10 00:00:00	pop	0
+逐小时 2026-10-10 01:00:00	time	2026-10-10 01:00:00
+逐小时 2026-10-10 01:00:00	temperature	16
+逐小时 2026-10-10 01:00:00	weather	多云
+逐小时 2026-10-10 01:00:00	wind_direction	东南风
+逐小时 2026-10-10 01:00:00	wind_speed	7
+逐小时 2026-10-10 01:00:00	wind_scale	2级
+逐小时 2026-10-10 01:00:00	humidity	65
+逐小时 2026-10-10 01:00:00	precip	0
+逐小时 2026-10-10 01:00:00	feels_like	16
+逐小时 2026-10-10 01:00:00	visibility	11.1
+逐小时 2026-10-10 01:00:00	pop	0
+逐小时 2026-10-10 02:00:00	time	2026-10-10 02:00:00
+逐小时 2026-10-10 02:00:00	temperature	15
+逐小时 2026-10-10 02:00:00	weather	多云
+逐小时 2026-10-10 02:00:00	wind_direction	东风
+逐小时 2026-10-10 02:00:00	wind_speed	7
+逐小时 2026-10-10 02:00:00	wind_scale	2级
+逐小时 2026-10-10 02:00:00	humidity	68
+逐小时 2026-10-10 02:00:00	precip	0
+逐小时 2026-10-10 02:00:00	feels_like	14
+逐小时 2026-10-10 02:00:00	visibility	11.1
+逐小时 2026-10-10 02:00:00	pop	0
+逐小时 2026-10-10 03:00:00	time	2026-10-10 03:00:00
+逐小时 2026-10-10 03:00:00	temperature	14
+逐小时 2026-10-10 03:00:00	weather	多云
+逐小时 2026-10-10 03:00:00	wind_direction	东南风
+逐小时 2026-10-10 03:00:00	wind_speed	7
+逐小时 2026-10-10 03:00:00	wind_scale	2级
+逐小时 2026-10-10 03:00:00	humidity	72
+逐小时 2026-10-10 03:00:00	precip	0
+逐小时 2026-10-10 03:00:00	feels_like	13
+逐小时 2026-10-10 03:00:00	visibility	11.1
+逐小时 2026-10-10 03:00:00	pop	0
+逐小时 2026-10-10 04:00:00	time	2026-10-10 04:00:00
+逐小时 2026-10-10 04:00:00	temperature	14
+逐小时 2026-10-10 04:00:00	weather	多云
+逐小时 2026-10-10 04:00:00	wind_direction	东北风
+逐小时 2026-10-10 04:00:00	wind_speed	7
+逐小时 2026-10-10 04:00:00	wind_scale	2级
+逐小时 2026-10-10 04:00:00	humidity	73
+逐小时 2026-10-10 04:00:00	precip	0
+逐小时 2026-10-10 04:00:00	feels_like	12
+逐小时 2026-10-10 04:00:00	visibility	11.1
+逐小时 2026-10-10 04:00:00	pop	0
+逐小时 2026-10-10 05:00:00	time	2026-10-10 05:00:00
+逐小时 2026-10-10 05:00:00	temperature	14
+逐小时 2026-10-10 05:00:00	weather	多云
+逐小时 2026-10-10 05:00:00	wind_direction	北风
+逐小时 2026-10-10 05:00:00	wind_speed	7
+逐小时 2026-10-10 05:00:00	wind_scale	2级
+逐小时 2026-10-10 05:00:00	humidity	74
+逐小时 2026-10-10 05:00:00	precip	0
+逐小时 2026-10-10 05:00:00	feels_like	12
+逐小时 2026-10-10 05:00:00	visibility	11.1
+逐小时 2026-10-10 05:00:00	pop	0
+逐小时 2026-10-10 06:00:00	time	2026-10-10 06:00:00
+逐小时 2026-10-10 06:00:00	temperature	15
+逐小时 2026-10-10 06:00:00	weather	多云
+逐小时 2026-10-10 06:00:00	wind_direction	东北风
+逐小时 2026-10-10 06:00:00	wind_speed	7
+逐小时 2026-10-10 06:00:00	wind_scale	2级
+逐小时 2026-10-10 06:00:00	humidity	77
+逐小时 2026-10-10 06:00:00	precip	0
+逐小时 2026-10-10 06:00:00	feels_like	12
+逐小时 2026-10-10 06:00:00	visibility	11.1
+逐小时 2026-10-10 06:00:00	pop	0
+逐小时 2026-10-10 07:00:00	time	2026-10-10 07:00:00
+逐小时 2026-10-10 07:00:00	temperature	16
+逐小时 2026-10-10 07:00:00	weather	多云
+逐小时 2026-10-10 07:00:00	wind_direction	东北风
+逐小时 2026-10-10 07:00:00	wind_speed	10
+逐小时 2026-10-10 07:00:00	wind_scale	2级
+逐小时 2026-10-10 07:00:00	humidity	78
+逐小时 2026-10-10 07:00:00	precip	0
+逐小时 2026-10-10 07:00:00	feels_like	13
+逐小时 2026-10-10 07:00:00	visibility	11.1
+逐小时 2026-10-10 07:00:00	pop	0
+逐小时 2026-10-10 08:00:00	time	2026-10-10 08:00:00
+逐小时 2026-10-10 08:00:00	temperature	14
+逐小时 2026-10-10 08:00:00	weather	晴
+逐小时 2026-10-10 08:00:00	wind_direction	北风
+逐小时 2026-10-10 08:00:00	wind_speed	10
+逐小时 2026-10-10 08:00:00	wind_scale	2级
+逐小时 2026-10-10 08:00:00	humidity	64
+逐小时 2026-10-10 08:00:00	precip	0
+逐小时 2026-10-10 08:00:00	feels_like	15
+逐小时 2026-10-10 08:00:00	visibility	11.1
+逐小时 2026-10-10 08:00:00	pop	0
+逐小时 2026-10-10 09:00:00	time	2026-10-10 09:00:00
+逐小时 2026-10-10 09:00:00	temperature	16
+逐小时 2026-10-10 09:00:00	weather	多云
+逐小时 2026-10-10 09:00:00	wind_direction	东北风
+逐小时 2026-10-10 09:00:00	wind_speed	9
+逐小时 2026-10-10 09:00:00	wind_scale	2级
+逐小时 2026-10-10 09:00:00	humidity	39
+逐小时 2026-10-10 09:00:00	precip	0
+逐小时 2026-10-10 09:00:00	feels_like	18
+逐小时 2026-10-10 09:00:00	visibility	11.1
+逐小时 2026-10-10 09:00:00	pop	0
+UAPI 附加详情	province	北京市
+UAPI 附加详情	city	北京
+UAPI 附加详情	adcode	110000
+UAPI 附加详情	weather	中度霾
+UAPI 附加详情	weather_icon	502
+UAPI 附加详情	temperature	18
+UAPI 附加详情	wind_direction	东北风
+UAPI 附加详情	wind_power	2级
+UAPI 附加详情	humidity	64
+UAPI 附加详情	report_time	11 分钟前发布
+UAPI 附加详情	temp_max	24
+UAPI 附加详情	temp_min	13
+UAPI 附加详情	feels_like	18
+UAPI 附加详情	visibility	3.8
+UAPI 附加详情	pressure	1018
+UAPI 附加详情	uv	4
+UAPI 附加详情	aqi	110
+UAPI 附加详情	aqi_level	3
+UAPI 附加详情	aqi_category	轻度污染
+UAPI 附加详情	aqi_primary	PM2.5
+UAPI 附加详情	air_pollutants.pm25	71
+UAPI 附加详情	air_pollutants.pm10	110
+UAPI 附加详情	air_pollutants.o3	64
+UAPI 附加详情	air_pollutants.no2	40
+UAPI 附加详情	air_pollutants.so2	4
+UAPI 附加详情	precipitation	0
+UAPI 附加详情	cloud	71
+UAPI 附加详情	life_indices.clothing.level	较舒适
+UAPI 附加详情	life_indices.clothing.brief	微凉
+UAPI 附加详情	life_indices.clothing.advice	建议穿薄外套、卫衣或长袖衬衫
+UAPI 附加详情	life_indices.uv.level	中等
+UAPI 附加详情	life_indices.uv.brief	中等
+UAPI 附加详情	life_indices.uv.advice	紫外线中等，建议涂抹SPF15+防晒霜，戴帽子
+UAPI 附加详情	life_indices.car_wash.level	较适宜
+UAPI 附加详情	life_indices.car_wash.brief	一般
+UAPI 附加详情	life_indices.car_wash.advice	空气质量偏差，洗车保持时间会明显缩短
+UAPI 附加详情	life_indices.drying.level	适宜
+UAPI 附加详情	life_indices.drying.brief	较好
+UAPI 附加详情	life_indices.drying.advice	天气较好，适合晾晒
+UAPI 附加详情	life_indices.air_conditioner.level	可制热
+UAPI 附加详情	life_indices.air_conditioner.brief	偏冷
+UAPI 附加详情	life_indices.air_conditioner.advice	室内偏冷，可考虑开启空调制热
+UAPI 附加详情	life_indices.cold_risk.level	较低
+UAPI 附加详情	life_indices.cold_risk.brief	较少发
+UAPI 附加详情	life_indices.cold_risk.advice	感冒风险较低，注意适当增减衣物
+UAPI 附加详情	life_indices.exercise.level	适宜
+UAPI 附加详情	life_indices.exercise.brief	较好
+UAPI 附加详情	life_indices.exercise.advice	天气适合运动，建议适当进行户外锻炼
+UAPI 附加详情	life_indices.comfort.level	较冷
+UAPI 附加详情	life_indices.comfort.brief	微凉
+UAPI 附加详情	life_indices.comfort.advice	体感微凉，穿着适中即可
+UAPI 附加详情	life_indices.travel.level	一般
+UAPI 附加详情	life_indices.travel.brief	尚可
+UAPI 附加详情	life_indices.travel.advice	空气质量偏差，出行时建议做好防护，尽量避开久留户外
+UAPI 附加详情	life_indices.fishing.level	极适宜
+UAPI 附加详情	life_indices.fishing.brief	爆护
+UAPI 附加详情	life_indices.fishing.advice	气压稳定温度适宜，绝佳钓鱼天气，鱼口大开
+UAPI 附加详情	life_indices.allergy.level	较易
+UAPI 附加详情	life_indices.allergy.brief	中等
+UAPI 附加详情	life_indices.allergy.advice	有一定过敏风险，敏感人群注意防护
+UAPI 附加详情	life_indices.sunscreen.level	SPF15
+UAPI 附加详情	life_indices.sunscreen.brief	中等
+UAPI 附加详情	life_indices.sunscreen.advice	紫外线中等，建议涂抹SPF15防晒霜
+UAPI 附加详情	life_indices.mood.level	良好
+UAPI 附加详情	life_indices.mood.brief	不错
+UAPI 附加详情	life_indices.mood.advice	天气舒适，心情愉快，享受美好的一天
+UAPI 附加详情	life_indices.beer.level	微量
+UAPI 附加详情	life_indices.beer.brief	偏凉
+UAPI 附加详情	life_indices.beer.advice	天气偏凉，可少量饮用或选择常温啤酒
+UAPI 附加详情	life_indices.umbrella.level	不需要
+UAPI 附加详情	life_indices.umbrella.brief	晴好
+UAPI 附加详情	life_indices.umbrella.advice	天气良好，无需携带雨伞
+UAPI 附加详情	life_indices.traffic.level	拥堵
+UAPI 附加详情	life_indices.traffic.brief	较差
+UAPI 附加详情	life_indices.traffic.advice	能见度偏低或污染较重，驾车请降低车速并加大跟车距离
+UAPI 附加详情	life_indices.air_purifier.level	需要开启
+UAPI 附加详情	life_indices.air_purifier.brief	中度
+UAPI 附加详情	life_indices.air_purifier.advice	空气质量中等偏差，建议开启空气净化器
+UAPI 附加详情	life_indices.pollen.level	中等
+UAPI 附加详情	life_indices.pollen.brief	中等
+UAPI 附加详情	life_indices.pollen.advice	花粉浓度中等，过敏体质者建议佩戴口罩
+UAPI 附加详情	minutely_precip.summary	未来两小时不会降雨，可以放心出门
+UAPI 附加详情	minutely_precip.update_time	2026-10-09T10:16:20+08:00
+UAPI 附加详情	minutely_precip.data[0].time	2026-10-09T10:16:20+08:00
+UAPI 附加详情	minutely_precip.data[0].precip	0
+UAPI 附加详情	minutely_precip.data[0].type	rain
+UAPI 附加详情	minutely_precip.data[1].time	2026-10-09T10:18:20+08:00
+UAPI 附加详情	minutely_precip.data[1].precip	0
+UAPI 附加详情	minutely_precip.data[1].type	rain
+UAPI 附加详情	minutely_precip.data[2].time	2026-10-09T10:20:20+08:00
+UAPI 附加详情	minutely_precip.data[2].precip	0
+UAPI 附加详情	minutely_precip.data[2].type	rain
+UAPI 附加详情	minutely_precip.data[3].time	2026-10-09T10:22:20+08:00
+UAPI 附加详情	minutely_precip.data[3].precip	0
+UAPI 附加详情	minutely_precip.data[3].type	rain
+UAPI 附加详情	minutely_precip.data[4].time	2026-10-09T10:24:20+08:00
+UAPI 附加详情	minutely_precip.data[4].precip	0
+UAPI 附加详情	minutely_precip.data[4].type	rain
+UAPI 附加详情	minutely_precip.data[5].time	2026-10-09T10:26:20+08:00
+UAPI 附加详情	minutely_precip.data[5].precip	0
+UAPI 附加详情	minutely_precip.data[5].type	rain
+UAPI 附加详情	minutely_precip.data[6].time	2026-10-09T10:28:20+08:00
+UAPI 附加详情	minutely_precip.data[6].precip	0
+UAPI 附加详情	minutely_precip.data[6].type	rain
+UAPI 附加详情	minutely_precip.data[7].time	2026-10-09T10:30:20+08:00
+UAPI 附加详情	minutely_precip.data[7].precip	0
+UAPI 附加详情	minutely_precip.data[7].type	rain
+UAPI 附加详情	minutely_precip.data[8].time	2026-10-09T10:32:20+08:00
+UAPI 附加详情	minutely_precip.data[8].precip	0
+UAPI 附加详情	minutely_precip.data[8].type	rain
+UAPI 附加详情	minutely_precip.data[9].time	2026-10-09T10:34:20+08:00
+UAPI 附加详情	minutely_precip.data[9].precip	0
+UAPI 附加详情	minutely_precip.data[9].type	rain
+UAPI 附加详情	minutely_precip.data[10].time	2026-10-09T10:36:20+08:00
+UAPI 附加详情	minutely_precip.data[10].precip	0
+UAPI 附加详情	minutely_precip.data[10].type	rain
+UAPI 附加详情	minutely_precip.data[11].time	2026-10-09T10:38:20+08:00
+UAPI 附加详情	minutely_precip.data[11].precip	0
+UAPI 附加详情	minutely_precip.data[11].type	rain
+UAPI 附加详情	minutely_precip.data[12].time	2026-10-09T10:40:20+08:00
+UAPI 附加详情	minutely_precip.data[12].precip	0
+UAPI 附加详情	minutely_precip.data[12].type	rain
+UAPI 附加详情	minutely_precip.data[13].time	2026-10-09T10:42:20+08:00
+UAPI 附加详情	minutely_precip.data[13].precip	0
+UAPI 附加详情	minutely_precip.data[13].type	rain
+UAPI 附加详情	minutely_precip.data[14].time	2026-10-09T10:44:20+08:00
+UAPI 附加详情	minutely_precip.data[14].precip	0
+UAPI 附加详情	minutely_precip.data[14].type	rain
+UAPI 附加详情	minutely_precip.data[15].time	2026-10-09T10:46:20+08:00
+UAPI 附加详情	minutely_precip.data[15].precip	0
+UAPI 附加详情	minutely_precip.data[15].type	rain
+UAPI 附加详情	minutely_precip.data[16].time	2026-10-09T10:48:20+08:00
+UAPI 附加详情	minutely_precip.data[16].precip	0
+UAPI 附加详情	minutely_precip.data[16].type	rain
+UAPI 附加详情	minutely_precip.data[17].time	2026-10-09T10:50:20+08:00
+UAPI 附加详情	minutely_precip.data[17].precip	0
+UAPI 附加详情	minutely_precip.data[17].type	rain
+UAPI 附加详情	minutely_precip.data[18].time	2026-10-09T10:52:20+08:00
+UAPI 附加详情	minutely_precip.data[18].precip	0
+UAPI 附加详情	minutely_precip.data[18].type	rain
+UAPI 附加详情	minutely_precip.data[19].time	2026-10-09T10:54:20+08:00
+UAPI 附加详情	minutely_precip.data[19].precip	0
+UAPI 附加详情	minutely_precip.data[19].type	rain
+UAPI 附加详情	minutely_precip.data[20].time	2026-10-09T10:56:20+08:00
+UAPI 附加详情	minutely_precip.data[20].precip	0
+UAPI 附加详情	minutely_precip.data[20].type	rain
+UAPI 附加详情	minutely_precip.data[21].time	2026-10-09T10:58:20+08:00
+UAPI 附加详情	minutely_precip.data[21].precip	0
+UAPI 附加详情	minutely_precip.data[21].type	rain
+UAPI 附加详情	minutely_precip.data[22].time	2026-10-09T11:00:20+08:00
+UAPI 附加详情	minutely_precip.data[22].precip	0
+UAPI 附加详情	minutely_precip.data[22].type	rain
+UAPI 附加详情	minutely_precip.data[23].time	2026-10-09T11:02:20+08:00
+UAPI 附加详情	minutely_precip.data[23].precip	0
+UAPI 附加详情	minutely_precip.data[23].type	rain
+UAPI 附加详情	minutely_precip.data[24].time	2026-10-09T11:04:20+08:00
+UAPI 附加详情	minutely_precip.data[24].precip	0
+UAPI 附加详情	minutely_precip.data[24].type	rain
+UAPI 附加详情	minutely_precip.data[25].time	2026-10-09T11:06:20+08:00
+UAPI 附加详情	minutely_precip.data[25].precip	0
+UAPI 附加详情	minutely_precip.data[25].type	rain
+UAPI 附加详情	minutely_precip.data[26].time	2026-10-09T11:08:20+08:00
+UAPI 附加详情	minutely_precip.data[26].precip	0
+UAPI 附加详情	minutely_precip.data[26].type	rain
+UAPI 附加详情	minutely_precip.data[27].time	2026-10-09T11:10:20+08:00
+UAPI 附加详情	minutely_precip.data[27].precip	0
+UAPI 附加详情	minutely_precip.data[27].type	rain
+UAPI 附加详情	minutely_precip.data[28].time	2026-10-09T11:12:20+08:00
+UAPI 附加详情	minutely_precip.data[28].precip	0
+UAPI 附加详情	minutely_precip.data[28].type	rain
+UAPI 附加详情	minutely_precip.data[29].time	2026-10-09T11:14:20+08:00
+UAPI 附加详情	minutely_precip.data[29].precip	0
+UAPI 附加详情	minutely_precip.data[29].type	rain
+UAPI 附加详情	minutely_precip.data[30].time	2026-10-09T11:16:20+08:00
+UAPI 附加详情	minutely_precip.data[30].precip	0
+UAPI 附加详情	minutely_precip.data[30].type	rain
+UAPI 附加详情	minutely_precip.data[31].time	2026-10-09T11:18:20+08:00
+UAPI 附加详情	minutely_precip.data[31].precip	0
+UAPI 附加详情	minutely_precip.data[31].type	rain
+UAPI 附加详情	minutely_precip.data[32].time	2026-10-09T11:20:20+08:00
+UAPI 附加详情	minutely_precip.data[32].precip	0
+UAPI 附加详情	minutely_precip.data[32].type	rain
+UAPI 附加详情	minutely_precip.data[33].time	2026-10-09T11:22:20+08:00
+UAPI 附加详情	minutely_precip.data[33].precip	0
+UAPI 附加详情	minutely_precip.data[33].type	rain
+UAPI 附加详情	minutely_precip.data[34].time	2026-10-09T11:24:20+08:00
+UAPI 附加详情	minutely_precip.data[34].precip	0
+UAPI 附加详情	minutely_precip.data[34].type	rain
+UAPI 附加详情	minutely_precip.data[35].time	2026-10-09T11:26:20+08:00
+UAPI 附加详情	minutely_precip.data[35].precip	0
+UAPI 附加详情	minutely_precip.data[35].type	rain
+UAPI 附加详情	minutely_precip.data[36].time	2026-10-09T11:28:20+08:00
+UAPI 附加详情	minutely_precip.data[36].precip	0
+UAPI 附加详情	minutely_precip.data[36].type	rain
+UAPI 附加详情	minutely_precip.data[37].time	2026-10-09T11:30:20+08:00
+UAPI 附加详情	minutely_precip.data[37].precip	0
+UAPI 附加详情	minutely_precip.data[37].type	rain
+UAPI 附加详情	minutely_precip.data[38].time	2026-10-09T11:32:20+08:00
+UAPI 附加详情	minutely_precip.data[38].precip	0
+UAPI 附加详情	minutely_precip.data[38].type	rain
+UAPI 附加详情	minutely_precip.data[39].time	2026-10-09T11:34:20+08:00
+UAPI 附加详情	minutely_precip.data[39].precip	0
+UAPI 附加详情	minutely_precip.data[39].type	rain
+UAPI 附加详情	minutely_precip.data[40].time	2026-10-09T11:36:20+08:00
+UAPI 附加详情	minutely_precip.data[40].precip	0
+UAPI 附加详情	minutely_precip.data[40].type	rain
+UAPI 附加详情	minutely_precip.data[41].time	2026-10-09T11:38:20+08:00
+UAPI 附加详情	minutely_precip.data[41].precip	0
+UAPI 附加详情	minutely_precip.data[41].type	rain
+UAPI 附加详情	minutely_precip.data[42].time	2026-10-09T11:40:20+08:00
+UAPI 附加详情	minutely_precip.data[42].precip	0
+UAPI 附加详情	minutely_precip.data[42].type	rain
+UAPI 附加详情	minutely_precip.data[43].time	2026-10-09T11:42:20+08:00
+UAPI 附加详情	minutely_precip.data[43].precip	0
+UAPI 附加详情	minutely_precip.data[43].type	rain
+UAPI 附加详情	minutely_precip.data[44].time	2026-10-09T11:44:20+08:00
+UAPI 附加详情	minutely_precip.data[44].precip	0
+UAPI 附加详情	minutely_precip.data[44].type	rain
+UAPI 附加详情	minutely_precip.data[45].time	2026-10-09T11:46:20+08:00
+UAPI 附加详情	minutely_precip.data[45].precip	0
+UAPI 附加详情	minutely_precip.data[45].type	rain
+UAPI 附加详情	minutely_precip.data[46].time	2026-10-09T11:48:20+08:00
+UAPI 附加详情	minutely_precip.data[46].precip	0
+UAPI 附加详情	minutely_precip.data[46].type	rain
+UAPI 附加详情	minutely_precip.data[47].time	2026-10-09T11:50:20+08:00
+UAPI 附加详情	minutely_precip.data[47].precip	0
+UAPI 附加详情	minutely_precip.data[47].type	rain
+UAPI 附加详情	minutely_precip.data[48].time	2026-10-09T11:52:20+08:00
+UAPI 附加详情	minutely_precip.data[48].precip	0
+UAPI 附加详情	minutely_precip.data[48].type	rain
+UAPI 附加详情	minutely_precip.data[49].time	2026-10-09T11:54:20+08:00
+UAPI 附加详情	minutely_precip.data[49].precip	0
+UAPI 附加详情	minutely_precip.data[49].type	rain
+UAPI 附加详情	minutely_precip.data[50].time	2026-10-09T11:56:20+08:00
+UAPI 附加详情	minutely_precip.data[50].precip	0
+UAPI 附加详情	minutely_precip.data[50].type	rain
+UAPI 附加详情	minutely_precip.data[51].time	2026-10-09T11:58:20+08:00
+UAPI 附加详情	minutely_precip.data[51].precip	0
+UAPI 附加详情	minutely_precip.data[51].type	rain
+UAPI 附加详情	minutely_precip.data[52].time	2026-10-09T12:00:20+08:00
+UAPI 附加详情	minutely_precip.data[52].precip	0
+UAPI 附加详情	minutely_precip.data[52].type	rain
+UAPI 附加详情	minutely_precip.data[53].time	2026-10-09T12:02:20+08:00
+UAPI 附加详情	minutely_precip.data[53].precip	0
+UAPI 附加详情	minutely_precip.data[53].type	rain
+UAPI 附加详情	minutely_precip.data[54].time	2026-10-09T12:04:20+08:00
+UAPI 附加详情	minutely_precip.data[54].precip	0
+UAPI 附加详情	minutely_precip.data[54].type	rain
+UAPI 附加详情	minutely_precip.data[55].time	2026-10-09T12:06:20+08:00
+UAPI 附加详情	minutely_precip.data[55].precip	0
+UAPI 附加详情	minutely_precip.data[55].type	rain
+UAPI 附加详情	minutely_precip.data[56].time	2026-10-09T12:08:20+08:00
+UAPI 附加详情	minutely_precip.data[56].precip	0
+UAPI 附加详情	minutely_precip.data[56].type	rain
+UAPI 附加详情	minutely_precip.data[57].time	2026-10-09T12:10:20+08:00
+UAPI 附加详情	minutely_precip.data[57].precip	0
+UAPI 附加详情	minutely_precip.data[57].type	rain
+UAPI 附加详情	minutely_precip.data[58].time	2026-10-09T12:12:20+08:00
+UAPI 附加详情	minutely_precip.data[58].precip	0
+UAPI 附加详情	minutely_precip.data[58].type	rain
+UAPI 附加详情	minutely_precip.data[59].time	2026-10-09T12:14:20+08:00
+UAPI 附加详情	minutely_precip.data[59].precip	0
+UAPI 附加详情	minutely_precip.data[59].type	rain
+UAPI 附加详情	minutely_precip.data[60].time	2026-10-09T12:16:20+08:00
+UAPI 附加详情	minutely_precip.data[60].precip	0
+UAPI 附加详情	minutely_precip.data[60].type	rain
+UAPI 附加详情	minutely_precip.data[61].time	2026-10-09T12:18:20+08:00
+UAPI 附加详情	minutely_precip.data[61].precip	0
+UAPI 附加详情	minutely_precip.data[61].type	rain
+UAPI 附加详情	minutely_precip.data[62].time	2026-10-09T12:20:20+08:00
+UAPI 附加详情	minutely_precip.data[62].precip	0
+UAPI 附加详情	minutely_precip.data[62].type	rain
+UAPI 附加详情	minutely_precip.data[63].time	2026-10-09T12:22:20+08:00
+UAPI 附加详情	minutely_precip.data[63].precip	0
+UAPI 附加详情	minutely_precip.data[63].type	rain
+UAPI 附加详情	minutely_precip.data[64].time	2026-10-09T12:24:20+08:00
+UAPI 附加详情	minutely_precip.data[64].precip	0
+UAPI 附加详情	minutely_precip.data[64].type	rain
+UAPI 附加详情	minutely_precip.data[65].time	2026-10-09T12:26:20+08:00
+UAPI 附加详情	minutely_precip.data[65].precip	0
+UAPI 附加详情	minutely_precip.data[65].type	rain
+UAPI 附加详情	minutely_precip.data[66].time	2026-10-09T12:28:20+08:00
+UAPI 附加详情	minutely_precip.data[66].precip	0
+UAPI 附加详情	minutely_precip.data[66].type	rain
+UAPI 附加详情	minutely_precip.data[67].time	2026-10-09T12:30:20+08:00
+UAPI 附加详情	minutely_precip.data[67].precip	0
+UAPI 附加详情	minutely_precip.data[67].type	rain
+UAPI 附加详情	minutely_precip.data[68].time	2026-10-09T12:32:20+08:00
+UAPI 附加详情	minutely_precip.data[68].precip	0
+UAPI 附加详情	minutely_precip.data[68].type	rain
+UAPI 附加详情	minutely_precip.data[69].time	2026-10-09T12:34:20+08:00
+UAPI 附加详情	minutely_precip.data[69].precip	0
+UAPI 附加详情	minutely_precip.data[69].type	rain
+UAPI 附加详情	minutely_precip.data[70].time	2026-10-09T12:36:20+08:00
+UAPI 附加详情	minutely_precip.data[70].precip	0
+UAPI 附加详情	minutely_precip.data[70].type	rain
+UAPI 附加详情	minutely_precip.data[71].time	2026-10-09T12:38:20+08:00
+UAPI 附加详情	minutely_precip.data[71].precip	0
+UAPI 附加详情	minutely_precip.data[71].type	rain
+UAPI 附加详情	minutely_precip.data[72].time	2026-10-09T12:40:20+08:00
+UAPI 附加详情	minutely_precip.data[72].precip	0
+UAPI 附加详情	minutely_precip.data[72].type	rain
+UAPI 附加详情	minutely_precip.data[73].time	2026-10-09T12:42:20+08:00
+UAPI 附加详情	minutely_precip.data[73].precip	0
+UAPI 附加详情	minutely_precip.data[73].type	rain
+UAPI 附加详情	minutely_precip.data[74].time	2026-10-09T12:44:20+08:00
+UAPI 附加详情	minutely_precip.data[74].precip	0
+UAPI 附加详情	minutely_precip.data[74].type	rain
+UAPI 附加详情	minutely_precip.data[75].time	2026-10-09T12:46:20+08:00
+UAPI 附加详情	minutely_precip.data[75].precip	0
+UAPI 附加详情	minutely_precip.data[75].type	rain
+UAPI 附加详情	minutely_precip.data[76].time	2026-10-09T12:48:20+08:00
+UAPI 附加详情	minutely_precip.data[76].precip	0
+UAPI 附加详情	minutely_precip.data[76].type	rain
+UAPI 附加详情	minutely_precip.data[77].time	2026-10-09T12:50:20+08:00
+UAPI 附加详情	minutely_precip.data[77].precip	0
+UAPI 附加详情	minutely_precip.data[77].type	rain
+UAPI 附加详情	minutely_precip.data[78].time	2026-10-09T12:52:20+08:00
+UAPI 附加详情	minutely_precip.data[78].precip	0
+UAPI 附加详情	minutely_precip.data[78].type	rain
+UAPI 附加详情	minutely_precip.data[79].time	2026-10-09T12:54:20+08:00
+UAPI 附加详情	minutely_precip.data[79].precip	0
+UAPI 附加详情	minutely_precip.data[79].type	rain
+UAPI 附加详情	minutely_precip.data[80].time	2026-10-09T12:56:20+08:00
+UAPI 附加详情	minutely_precip.data[80].precip	0
+UAPI 附加详情	minutely_precip.data[80].type	rain
+UAPI 附加详情	minutely_precip.data[81].time	2026-10-09T12:58:20+08:00
+UAPI 附加详情	minutely_precip.data[81].precip	0
+UAPI 附加详情	minutely_precip.data[81].type	rain
+UAPI 附加详情	minutely_precip.data[82].time	2026-10-09T13:00:20+08:00
+UAPI 附加详情	minutely_precip.data[82].precip	0
+UAPI 附加详情	minutely_precip.data[82].type	rain
+UAPI 附加详情	minutely_precip.data[83].time	2026-10-09T13:02:20+08:00
+UAPI 附加详情	minutely_precip.data[83].precip	0
+UAPI 附加详情	minutely_precip.data[83].type	rain
+UAPI 附加详情	minutely_precip.data[84].time	2026-10-09T13:04:20+08:00
+UAPI 附加详情	minutely_precip.data[84].precip	0
+UAPI 附加详情	minutely_precip.data[84].type	rain
+UAPI 附加详情	minutely_precip.data[85].time	2026-10-09T13:06:20+08:00
+UAPI 附加详情	minutely_precip.data[85].precip	0
+UAPI 附加详情	minutely_precip.data[85].type	rain
+UAPI 附加详情	minutely_precip.data[86].time	2026-10-09T13:08:20+08:00
+UAPI 附加详情	minutely_precip.data[86].precip	0
+UAPI 附加详情	minutely_precip.data[86].type	rain
+UAPI 附加详情	minutely_precip.data[87].time	2026-10-09T13:10:20+08:00
+UAPI 附加详情	minutely_precip.data[87].precip	0
+UAPI 附加详情	minutely_precip.data[87].type	rain
+UAPI 附加详情	minutely_precip.data[88].time	2026-10-09T13:12:20+08:00
+UAPI 附加详情	minutely_precip.data[88].precip	0
+UAPI 附加详情	minutely_precip.data[88].type	rain
+UAPI 附加详情	minutely_precip.data[89].time	2026-10-09T13:14:20+08:00
+UAPI 附加详情	minutely_precip.data[89].precip	0
+UAPI 附加详情	minutely_precip.data[89].type	rain
+UAPI 附加详情	minutely_precip.data[90].time	2026-10-09T13:16:20+08:00
+UAPI 附加详情	minutely_precip.data[90].precip	0
+UAPI 附加详情	minutely_precip.data[90].type	rain
+UAPI 附加详情	minutely_precip.data[91].time	2026-10-09T13:18:20+08:00
+UAPI 附加详情	minutely_precip.data[91].precip	0
+UAPI 附加详情	minutely_precip.data[91].type	rain
+UAPI 附加详情	minutely_precip.data[92].time	2026-10-09T13:20:20+08:00
+UAPI 附加详情	minutely_precip.data[92].precip	0
+UAPI 附加详情	minutely_precip.data[92].type	rain
+UAPI 附加详情	minutely_precip.data[93].time	2026-10-09T13:22:20+08:00
+UAPI 附加详情	minutely_precip.data[93].precip	0
+UAPI 附加详情	minutely_precip.data[93].type	rain
+UAPI 附加详情	minutely_precip.data[94].time	2026-10-09T13:24:20+08:00
+UAPI 附加详情	minutely_precip.data[94].precip	0
+UAPI 附加详情	minutely_precip.data[94].type	rain
+UAPI 附加详情	minutely_precip.data[95].time	2026-10-09T13:26:20+08:00
+UAPI 附加详情	minutely_precip.data[95].precip	0
+UAPI 附加详情	minutely_precip.data[95].type	rain
+UAPI 附加详情	minutely_precip.data[96].time	2026-10-09T13:28:20+08:00
+UAPI 附加详情	minutely_precip.data[96].precip	0
+UAPI 附加详情	minutely_precip.data[96].type	rain
+UAPI 附加详情	minutely_precip.data[97].time	2026-10-09T13:30:20+08:00
+UAPI 附加详情	minutely_precip.data[97].precip	0
+UAPI 附加详情	minutely_precip.data[97].type	rain
+UAPI 附加详情	minutely_precip.data[98].time	2026-10-09T13:32:20+08:00
+UAPI 附加详情	minutely_precip.data[98].precip	0
+UAPI 附加详情	minutely_precip.data[98].type	rain
+UAPI 附加详情	minutely_precip.data[99].time	2026-10-09T13:34:20+08:00
+UAPI 附加详情	minutely_precip.data[99].precip	0
+UAPI 附加详情	minutely_precip.data[99].type	rain
+UAPI 附加详情	minutely_precip.data[100].time	2026-10-09T13:36:20+08:00
+UAPI 附加详情	minutely_precip.data[100].precip	0
+UAPI 附加详情	minutely_precip.data[100].type	rain
+UAPI 附加详情	minutely_precip.data[101].time	2026-10-09T13:38:20+08:00
+UAPI 附加详情	minutely_precip.data[101].precip	0
+UAPI 附加详情	minutely_precip.data[101].type	rain
+UAPI 附加详情	minutely_precip.data[102].time	2026-10-09T13:40:20+08:00
+UAPI 附加详情	minutely_precip.data[102].precip	0
+UAPI 附加详情	minutely_precip.data[102].type	rain
+UAPI 附加详情	minutely_precip.data[103].time	2026-10-09T13:42:20+08:00
+UAPI 附加详情	minutely_precip.data[103].precip	0
+UAPI 附加详情	minutely_precip.data[103].type	rain
+UAPI 附加详情	minutely_precip.data[104].time	2026-10-09T13:44:20+08:00
+UAPI 附加详情	minutely_precip.data[104].precip	0
+UAPI 附加详情	minutely_precip.data[104].type	rain
+UAPI 附加详情	minutely_precip.data[105].time	2026-10-09T13:46:20+08:00
+UAPI 附加详情	minutely_precip.data[105].precip	0
+UAPI 附加详情	minutely_precip.data[105].type	rain
+UAPI 附加详情	minutely_precip.data[106].time	2026-10-09T13:48:20+08:00
+UAPI 附加详情	minutely_precip.data[106].precip	0
+UAPI 附加详情	minutely_precip.data[106].type	rain
+UAPI 附加详情	minutely_precip.data[107].time	2026-10-09T13:50:20+08:00
+UAPI 附加详情	minutely_precip.data[107].precip	0
+UAPI 附加详情	minutely_precip.data[107].type	rain
+UAPI 附加详情	minutely_precip.data[108].time	2026-10-09T13:52:20+08:00
+UAPI 附加详情	minutely_precip.data[108].precip	0
+UAPI 附加详情	minutely_precip.data[108].type	rain
+UAPI 附加详情	minutely_precip.data[109].time	2026-10-09T13:54:20+08:00
+UAPI 附加详情	minutely_precip.data[109].precip	0
+UAPI 附加详情	minutely_precip.data[109].type	rain
+UAPI 附加详情	minutely_precip.data[110].time	2026-10-09T13:56:20+08:00
+UAPI 附加详情	minutely_precip.data[110].precip	0
+UAPI 附加详情	minutely_precip.data[110].type	rain
+UAPI 附加详情	minutely_precip.data[111].time	2026-10-09T13:58:20+08:00
+UAPI 附加详情	minutely_precip.data[111].precip	0
+UAPI 附加详情	minutely_precip.data[111].type	rain
+UAPI 附加详情	minutely_precip.data[112].time	2026-10-09T14:00:20+08:00
+UAPI 附加详情	minutely_precip.data[112].precip	0
+UAPI 附加详情	minutely_precip.data[112].type	rain
+UAPI 附加详情	minutely_precip.data[113].time	2026-10-09T14:02:20+08:00
+UAPI 附加详情	minutely_precip.data[113].precip	0
+UAPI 附加详情	minutely_precip.data[113].type	rain
+UAPI 附加详情	minutely_precip.data[114].time	2026-10-09T14:04:20+08:00
+UAPI 附加详情	minutely_precip.data[114].precip	0
+UAPI 附加详情	minutely_precip.data[114].type	rain
+UAPI 附加详情	minutely_precip.data[115].time	2026-10-09T14:06:20+08:00
+UAPI 附加详情	minutely_precip.data[115].precip	0
+UAPI 附加详情	minutely_precip.data[115].type	rain
+UAPI 附加详情	minutely_precip.data[116].time	2026-10-09T14:08:20+08:00
+UAPI 附加详情	minutely_precip.data[116].precip	0
+UAPI 附加详情	minutely_precip.data[116].type	rain
+UAPI 附加详情	minutely_precip.data[117].time	2026-10-09T14:10:20+08:00
+UAPI 附加详情	minutely_precip.data[117].precip	0
+UAPI 附加详情	minutely_precip.data[117].type	rain
+UAPI 附加详情	minutely_precip.data[118].time	2026-10-09T14:12:20+08:00
+UAPI 附加详情	minutely_precip.data[118].precip	0
+UAPI 附加详情	minutely_precip.data[118].type	rain
+UAPI 附加详情	minutely_precip.data[119].time	2026-10-09T14:14:20+08:00
+UAPI 附加详情	minutely_precip.data[119].precip	0
+UAPI 附加详情	minutely_precip.data[119].type	rain
+UAPI 附加详情	minutely_forecast.summary	未来两小时不会降雨，可以放心出门
+UAPI 附加详情	minutely_forecast.update_time	2026-10-09T10:16:20+08:00
+UAPI 附加详情	minutely_forecast.data[0].time	2026-10-09T10:16:20+08:00
+UAPI 附加详情	minutely_forecast.data[0].precip	0
+UAPI 附加详情	minutely_forecast.data[0].type	rain
+UAPI 附加详情	minutely_forecast.data[1].time	2026-10-09T10:18:20+08:00
+UAPI 附加详情	minutely_forecast.data[1].precip	0
+UAPI 附加详情	minutely_forecast.data[1].type	rain
+UAPI 附加详情	minutely_forecast.data[2].time	2026-10-09T10:20:20+08:00
+UAPI 附加详情	minutely_forecast.data[2].precip	0
+UAPI 附加详情	minutely_forecast.data[2].type	rain
+UAPI 附加详情	minutely_forecast.data[3].time	2026-10-09T10:22:20+08:00
+UAPI 附加详情	minutely_forecast.data[3].precip	0
+UAPI 附加详情	minutely_forecast.data[3].type	rain
+UAPI 附加详情	minutely_forecast.data[4].time	2026-10-09T10:24:20+08:00
+UAPI 附加详情	minutely_forecast.data[4].precip	0
+UAPI 附加详情	minutely_forecast.data[4].type	rain
+UAPI 附加详情	minutely_forecast.data[5].time	2026-10-09T10:26:20+08:00
+UAPI 附加详情	minutely_forecast.data[5].precip	0
+UAPI 附加详情	minutely_forecast.data[5].type	rain
+UAPI 附加详情	minutely_forecast.data[6].time	2026-10-09T10:28:20+08:00
+UAPI 附加详情	minutely_forecast.data[6].precip	0
+UAPI 附加详情	minutely_forecast.data[6].type	rain
+UAPI 附加详情	minutely_forecast.data[7].time	2026-10-09T10:30:20+08:00
+UAPI 附加详情	minutely_forecast.data[7].precip	0
+UAPI 附加详情	minutely_forecast.data[7].type	rain
+UAPI 附加详情	minutely_forecast.data[8].time	2026-10-09T10:32:20+08:00
+UAPI 附加详情	minutely_forecast.data[8].precip	0
+UAPI 附加详情	minutely_forecast.data[8].type	rain
+UAPI 附加详情	minutely_forecast.data[9].time	2026-10-09T10:34:20+08:00
+UAPI 附加详情	minutely_forecast.data[9].precip	0
+UAPI 附加详情	minutely_forecast.data[9].type	rain
+UAPI 附加详情	minutely_forecast.data[10].time	2026-10-09T10:36:20+08:00
+UAPI 附加详情	minutely_forecast.data[10].precip	0
+UAPI 附加详情	minutely_forecast.data[10].type	rain
+UAPI 附加详情	minutely_forecast.data[11].time	2026-10-09T10:38:20+08:00
+UAPI 附加详情	minutely_forecast.data[11].precip	0
+UAPI 附加详情	minutely_forecast.data[11].type	rain
+UAPI 附加详情	minutely_forecast.data[12].time	2026-10-09T10:40:20+08:00
+UAPI 附加详情	minutely_forecast.data[12].precip	0
+UAPI 附加详情	minutely_forecast.data[12].type	rain
+UAPI 附加详情	minutely_forecast.data[13].time	2026-10-09T10:42:20+08:00
+UAPI 附加详情	minutely_forecast.data[13].precip	0
+UAPI 附加详情	minutely_forecast.data[13].type	rain
+UAPI 附加详情	minutely_forecast.data[14].time	2026-10-09T10:44:20+08:00
+UAPI 附加详情	minutely_forecast.data[14].precip	0
+UAPI 附加详情	minutely_forecast.data[14].type	rain
+UAPI 附加详情	minutely_forecast.data[15].time	2026-10-09T10:46:20+08:00
+UAPI 附加详情	minutely_forecast.data[15].precip	0
+UAPI 附加详情	minutely_forecast.data[15].type	rain
+UAPI 附加详情	minutely_forecast.data[16].time	2026-10-09T10:48:20+08:00
+UAPI 附加详情	minutely_forecast.data[16].precip	0
+UAPI 附加详情	minutely_forecast.data[16].type	rain
+UAPI 附加详情	minutely_forecast.data[17].time	2026-10-09T10:50:20+08:00
+UAPI 附加详情	minutely_forecast.data[17].precip	0
+UAPI 附加详情	minutely_forecast.data[17].type	rain
+UAPI 附加详情	minutely_forecast.data[18].time	2026-10-09T10:52:20+08:00
+UAPI 附加详情	minutely_forecast.data[18].precip	0
+UAPI 附加详情	minutely_forecast.data[18].type	rain
+UAPI 附加详情	minutely_forecast.data[19].time	2026-10-09T10:54:20+08:00
+UAPI 附加详情	minutely_forecast.data[19].precip	0
+UAPI 附加详情	minutely_forecast.data[19].type	rain
+UAPI 附加详情	minutely_forecast.data[20].time	2026-10-09T10:56:20+08:00
+UAPI 附加详情	minutely_forecast.data[20].precip	0
+UAPI 附加详情	minutely_forecast.data[20].type	rain
+UAPI 附加详情	minutely_forecast.data[21].time	2026-10-09T10:58:20+08:00
+UAPI 附加详情	minutely_forecast.data[21].precip	0
+UAPI 附加详情	minutely_forecast.data[21].type	rain
+UAPI 附加详情	minutely_forecast.data[22].time	2026-10-09T11:00:20+08:00
+UAPI 附加详情	minutely_forecast.data[22].precip	0
+UAPI 附加详情	minutely_forecast.data[22].type	rain
+UAPI 附加详情	minutely_forecast.data[23].time	2026-10-09T11:02:20+08:00
+UAPI 附加详情	minutely_forecast.data[23].precip	0
+UAPI 附加详情	minutely_forecast.data[23].type	rain
+UAPI 附加详情	minutely_forecast.data[24].time	2026-10-09T11:04:20+08:00
+UAPI 附加详情	minutely_forecast.data[24].precip	0
+UAPI 附加详情	minutely_forecast.data[24].type	rain
+UAPI 附加详情	minutely_forecast.data[25].time	2026-10-09T11:06:20+08:00
+UAPI 附加详情	minutely_forecast.data[25].precip	0
+UAPI 附加详情	minutely_forecast.data[25].type	rain
+UAPI 附加详情	minutely_forecast.data[26].time	2026-10-09T11:08:20+08:00
+UAPI 附加详情	minutely_forecast.data[26].precip	0
+UAPI 附加详情	minutely_forecast.data[26].type	rain
+UAPI 附加详情	minutely_forecast.data[27].time	2026-10-09T11:10:20+08:00
+UAPI 附加详情	minutely_forecast.data[27].precip	0
+UAPI 附加详情	minutely_forecast.data[27].type	rain
+UAPI 附加详情	minutely_forecast.data[28].time	2026-10-09T11:12:20+08:00
+UAPI 附加详情	minutely_forecast.data[28].precip	0
+UAPI 附加详情	minutely_forecast.data[28].type	rain
+UAPI 附加详情	minutely_forecast.data[29].time	2026-10-09T11:14:20+08:00
+UAPI 附加详情	minutely_forecast.data[29].precip	0
+UAPI 附加详情	minutely_forecast.data[29].type	rain
+UAPI 附加详情	minutely_forecast.data[30].time	2026-10-09T11:16:20+08:00
+UAPI 附加详情	minutely_forecast.data[30].precip	0
+UAPI 附加详情	minutely_forecast.data[30].type	rain
+UAPI 附加详情	minutely_forecast.data[31].time	2026-10-09T11:18:20+08:00
+UAPI 附加详情	minutely_forecast.data[31].precip	0
+UAPI 附加详情	minutely_forecast.data[31].type	rain
+UAPI 附加详情	minutely_forecast.data[32].time	2026-10-09T11:20:20+08:00
+UAPI 附加详情	minutely_forecast.data[32].precip	0
+UAPI 附加详情	minutely_forecast.data[32].type	rain
+UAPI 附加详情	minutely_forecast.data[33].time	2026-10-09T11:22:20+08:00
+UAPI 附加详情	minutely_forecast.data[33].precip	0
+UAPI 附加详情	minutely_forecast.data[33].type	rain
+UAPI 附加详情	minutely_forecast.data[34].time	2026-10-09T11:24:20+08:00
+UAPI 附加详情	minutely_forecast.data[34].precip	0
+UAPI 附加详情	minutely_forecast.data[34].type	rain
+UAPI 附加详情	minutely_forecast.data[35].time	2026-10-09T11:26:20+08:00
+UAPI 附加详情	minutely_forecast.data[35].precip	0
+UAPI 附加详情	minutely_forecast.data[35].type	rain
+UAPI 附加详情	minutely_forecast.data[36].time	2026-10-09T11:28:20+08:00
+UAPI 附加详情	minutely_forecast.data[36].precip	0
+UAPI 附加详情	minutely_forecast.data[36].type	rain
+UAPI 附加详情	minutely_forecast.data[37].time	2026-10-09T11:30:20+08:00
+UAPI 附加详情	minutely_forecast.data[37].precip	0
+UAPI 附加详情	minutely_forecast.data[37].type	rain
+UAPI 附加详情	minutely_forecast.data[38].time	2026-10-09T11:32:20+08:00
+UAPI 附加详情	minutely_forecast.data[38].precip	0
+UAPI 附加详情	minutely_forecast.data[38].type	rain
+UAPI 附加详情	minutely_forecast.data[39].time	2026-10-09T11:34:20+08:00
+UAPI 附加详情	minutely_forecast.data[39].precip	0
+UAPI 附加详情	minutely_forecast.data[39].type	rain
+UAPI 附加详情	minutely_forecast.data[40].time	2026-10-09T11:36:20+08:00
+UAPI 附加详情	minutely_forecast.data[40].precip	0
+UAPI 附加详情	minutely_forecast.data[40].type	rain
+UAPI 附加详情	minutely_forecast.data[41].time	2026-10-09T11:38:20+08:00
+UAPI 附加详情	minutely_forecast.data[41].precip	0
+UAPI 附加详情	minutely_forecast.data[41].type	rain
+UAPI 附加详情	minutely_forecast.data[42].time	2026-10-09T11:40:20+08:00
+UAPI 附加详情	minutely_forecast.data[42].precip	0
+UAPI 附加详情	minutely_forecast.data[42].type	rain
+UAPI 附加详情	minutely_forecast.data[43].time	2026-10-09T11:42:20+08:00
+UAPI 附加详情	minutely_forecast.data[43].precip	0
+UAPI 附加详情	minutely_forecast.data[43].type	rain
+UAPI 附加详情	minutely_forecast.data[44].time	2026-10-09T11:44:20+08:00
+UAPI 附加详情	minutely_forecast.data[44].precip	0
+UAPI 附加详情	minutely_forecast.data[44].type	rain
+UAPI 附加详情	minutely_forecast.data[45].time	2026-10-09T11:46:20+08:00
+UAPI 附加详情	minutely_forecast.data[45].precip	0
+UAPI 附加详情	minutely_forecast.data[45].type	rain
+UAPI 附加详情	minutely_forecast.data[46].time	2026-10-09T11:48:20+08:00
+UAPI 附加详情	minutely_forecast.data[46].precip	0
+UAPI 附加详情	minutely_forecast.data[46].type	rain
+UAPI 附加详情	minutely_forecast.data[47].time	2026-10-09T11:50:20+08:00
+UAPI 附加详情	minutely_forecast.data[47].precip	0
+UAPI 附加详情	minutely_forecast.data[47].type	rain
+UAPI 附加详情	minutely_forecast.data[48].time	2026-10-09T11:52:20+08:00
+UAPI 附加详情	minutely_forecast.data[48].precip	0
+UAPI 附加详情	minutely_forecast.data[48].type	rain
+UAPI 附加详情	minutely_forecast.data[49].time	2026-10-09T11:54:20+08:00
+UAPI 附加详情	minutely_forecast.data[49].precip	0
+UAPI 附加详情	minutely_forecast.data[49].type	rain
+UAPI 附加详情	minutely_forecast.data[50].time	2026-10-09T11:56:20+08:00
+UAPI 附加详情	minutely_forecast.data[50].precip	0
+UAPI 附加详情	minutely_forecast.data[50].type	rain
+UAPI 附加详情	minutely_forecast.data[51].time	2026-10-09T11:58:20+08:00
+UAPI 附加详情	minutely_forecast.data[51].precip	0
+UAPI 附加详情	minutely_forecast.data[51].type	rain
+UAPI 附加详情	minutely_forecast.data[52].time	2026-10-09T12:00:20+08:00
+UAPI 附加详情	minutely_forecast.data[52].precip	0
+UAPI 附加详情	minutely_forecast.data[52].type	rain
+UAPI 附加详情	minutely_forecast.data[53].time	2026-10-09T12:02:20+08:00
+UAPI 附加详情	minutely_forecast.data[53].precip	0
+UAPI 附加详情	minutely_forecast.data[53].type	rain
+UAPI 附加详情	minutely_forecast.data[54].time	2026-10-09T12:04:20+08:00
+UAPI 附加详情	minutely_forecast.data[54].precip	0
+UAPI 附加详情	minutely_forecast.data[54].type	rain
+UAPI 附加详情	minutely_forecast.data[55].time	2026-10-09T12:06:20+08:00
+UAPI 附加详情	minutely_forecast.data[55].precip	0
+UAPI 附加详情	minutely_forecast.data[55].type	rain
+UAPI 附加详情	minutely_forecast.data[56].time	2026-10-09T12:08:20+08:00
+UAPI 附加详情	minutely_forecast.data[56].precip	0
+UAPI 附加详情	minutely_forecast.data[56].type	rain
+UAPI 附加详情	minutely_forecast.data[57].time	2026-10-09T12:10:20+08:00
+UAPI 附加详情	minutely_forecast.data[57].precip	0
+UAPI 附加详情	minutely_forecast.data[57].type	rain
+UAPI 附加详情	minutely_forecast.data[58].time	2026-10-09T12:12:20+08:00
+UAPI 附加详情	minutely_forecast.data[58].precip	0
+UAPI 附加详情	minutely_forecast.data[58].type	rain
+UAPI 附加详情	minutely_forecast.data[59].time	2026-10-09T12:14:20+08:00
+UAPI 附加详情	minutely_forecast.data[59].precip	0
+UAPI 附加详情	minutely_forecast.data[59].type	rain
+UAPI 附加详情	minutely_forecast.data[60].time	2026-10-09T12:16:20+08:00
+UAPI 附加详情	minutely_forecast.data[60].precip	0
+UAPI 附加详情	minutely_forecast.data[60].type	rain
+UAPI 附加详情	minutely_forecast.data[61].time	2026-10-09T12:18:20+08:00
+UAPI 附加详情	minutely_forecast.data[61].precip	0
+UAPI 附加详情	minutely_forecast.data[61].type	rain
+UAPI 附加详情	minutely_forecast.data[62].time	2026-10-09T12:20:20+08:00
+UAPI 附加详情	minutely_forecast.data[62].precip	0
+UAPI 附加详情	minutely_forecast.data[62].type	rain
+UAPI 附加详情	minutely_forecast.data[63].time	2026-10-09T12:22:20+08:00
+UAPI 附加详情	minutely_forecast.data[63].precip	0
+UAPI 附加详情	minutely_forecast.data[63].type	rain
+UAPI 附加详情	minutely_forecast.data[64].time	2026-10-09T12:24:20+08:00
+UAPI 附加详情	minutely_forecast.data[64].precip	0
+UAPI 附加详情	minutely_forecast.data[64].type	rain
+UAPI 附加详情	minutely_forecast.data[65].time	2026-10-09T12:26:20+08:00
+UAPI 附加详情	minutely_forecast.data[65].precip	0
+UAPI 附加详情	minutely_forecast.data[65].type	rain
+UAPI 附加详情	minutely_forecast.data[66].time	2026-10-09T12:28:20+08:00
+UAPI 附加详情	minutely_forecast.data[66].precip	0
+UAPI 附加详情	minutely_forecast.data[66].type	rain
+UAPI 附加详情	minutely_forecast.data[67].time	2026-10-09T12:30:20+08:00
+UAPI 附加详情	minutely_forecast.data[67].precip	0
+UAPI 附加详情	minutely_forecast.data[67].type	rain
+UAPI 附加详情	minutely_forecast.data[68].time	2026-10-09T12:32:20+08:00
+UAPI 附加详情	minutely_forecast.data[68].precip	0
+UAPI 附加详情	minutely_forecast.data[68].type	rain
+UAPI 附加详情	minutely_forecast.data[69].time	2026-10-09T12:34:20+08:00
+UAPI 附加详情	minutely_forecast.data[69].precip	0
+UAPI 附加详情	minutely_forecast.data[69].type	rain
+UAPI 附加详情	minutely_forecast.data[70].time	2026-10-09T12:36:20+08:00
+UAPI 附加详情	minutely_forecast.data[70].precip	0
+UAPI 附加详情	minutely_forecast.data[70].type	rain
+UAPI 附加详情	minutely_forecast.data[71].time	2026-10-09T12:38:20+08:00
+UAPI 附加详情	minutely_forecast.data[71].precip	0
+UAPI 附加详情	minutely_forecast.data[71].type	rain
+UAPI 附加详情	minutely_forecast.data[72].time	2026-10-09T12:40:20+08:00
+UAPI 附加详情	minutely_forecast.data[72].precip	0
+UAPI 附加详情	minutely_forecast.data[72].type	rain
+UAPI 附加详情	minutely_forecast.data[73].time	2026-10-09T12:42:20+08:00
+UAPI 附加详情	minutely_forecast.data[73].precip	0
+UAPI 附加详情	minutely_forecast.data[73].type	rain
+UAPI 附加详情	minutely_forecast.data[74].time	2026-10-09T12:44:20+08:00
+UAPI 附加详情	minutely_forecast.data[74].precip	0
+UAPI 附加详情	minutely_forecast.data[74].type	rain
+UAPI 附加详情	minutely_forecast.data[75].time	2026-10-09T12:46:20+08:00
+UAPI 附加详情	minutely_forecast.data[75].precip	0
+UAPI 附加详情	minutely_forecast.data[75].type	rain
+UAPI 附加详情	minutely_forecast.data[76].time	2026-10-09T12:48:20+08:00
+UAPI 附加详情	minutely_forecast.data[76].precip	0
+UAPI 附加详情	minutely_forecast.data[76].type	rain
+UAPI 附加详情	minutely_forecast.data[77].time	2026-10-09T12:50:20+08:00
+UAPI 附加详情	minutely_forecast.data[77].precip	0
+UAPI 附加详情	minutely_forecast.data[77].type	rain
+UAPI 附加详情	minutely_forecast.data[78].time	2026-10-09T12:52:20+08:00
+UAPI 附加详情	minutely_forecast.data[78].precip	0
+UAPI 附加详情	minutely_forecast.data[78].type	rain
+UAPI 附加详情	minutely_forecast.data[79].time	2026-10-09T12:54:20+08:00
+UAPI 附加详情	minutely_forecast.data[79].precip	0
+UAPI 附加详情	minutely_forecast.data[79].type	rain
+UAPI 附加详情	minutely_forecast.data[80].time	2026-10-09T12:56:20+08:00
+UAPI 附加详情	minutely_forecast.data[80].precip	0
+UAPI 附加详情	minutely_forecast.data[80].type	rain
+UAPI 附加详情	minutely_forecast.data[81].time	2026-10-09T12:58:20+08:00
+UAPI 附加详情	minutely_forecast.data[81].precip	0
+UAPI 附加详情	minutely_forecast.data[81].type	rain
+UAPI 附加详情	minutely_forecast.data[82].time	2026-10-09T13:00:20+08:00
+UAPI 附加详情	minutely_forecast.data[82].precip	0
+UAPI 附加详情	minutely_forecast.data[82].type	rain
+UAPI 附加详情	minutely_forecast.data[83].time	2026-10-09T13:02:20+08:00
+UAPI 附加详情	minutely_forecast.data[83].precip	0
+UAPI 附加详情	minutely_forecast.data[83].type	rain
+UAPI 附加详情	minutely_forecast.data[84].time	2026-10-09T13:04:20+08:00
+UAPI 附加详情	minutely_forecast.data[84].precip	0
+UAPI 附加详情	minutely_forecast.data[84].type	rain
+UAPI 附加详情	minutely_forecast.data[85].time	2026-10-09T13:06:20+08:00
+UAPI 附加详情	minutely_forecast.data[85].precip	0
+UAPI 附加详情	minutely_forecast.data[85].type	rain
+UAPI 附加详情	minutely_forecast.data[86].time	2026-10-09T13:08:20+08:00
+UAPI 附加详情	minutely_forecast.data[86].precip	0
+UAPI 附加详情	minutely_forecast.data[86].type	rain
+UAPI 附加详情	minutely_forecast.data[87].time	2026-10-09T13:10:20+08:00
+UAPI 附加详情	minutely_forecast.data[87].precip	0
+UAPI 附加详情	minutely_forecast.data[87].type	rain
+UAPI 附加详情	minutely_forecast.data[88].time	2026-10-09T13:12:20+08:00
+UAPI 附加详情	minutely_forecast.data[88].precip	0
+UAPI 附加详情	minutely_forecast.data[88].type	rain
+UAPI 附加详情	minutely_forecast.data[89].time	2026-10-09T13:14:20+08:00
+UAPI 附加详情	minutely_forecast.data[89].precip	0
+UAPI 附加详情	minutely_forecast.data[89].type	rain
+UAPI 附加详情	minutely_forecast.data[90].time	2026-10-09T13:16:20+08:00
+UAPI 附加详情	minutely_forecast.data[90].precip	0
+UAPI 附加详情	minutely_forecast.data[90].type	rain
+UAPI 附加详情	minutely_forecast.data[91].time	2026-10-09T13:18:20+08:00
+UAPI 附加详情	minutely_forecast.data[91].precip	0
+UAPI 附加详情	minutely_forecast.data[91].type	rain
+UAPI 附加详情	minutely_forecast.data[92].time	2026-10-09T13:20:20+08:00
+UAPI 附加详情	minutely_forecast.data[92].precip	0
+UAPI 附加详情	minutely_forecast.data[92].type	rain
+UAPI 附加详情	minutely_forecast.data[93].time	2026-10-09T13:22:20+08:00
+UAPI 附加详情	minutely_forecast.data[93].precip	0
+UAPI 附加详情	minutely_forecast.data[93].type	rain
+UAPI 附加详情	minutely_forecast.data[94].time	2026-10-09T13:24:20+08:00
+UAPI 附加详情	minutely_forecast.data[94].precip	0
+UAPI 附加详情	minutely_forecast.data[94].type	rain
+UAPI 附加详情	minutely_forecast.data[95].time	2026-10-09T13:26:20+08:00
+UAPI 附加详情	minutely_forecast.data[95].precip	0
+UAPI 附加详情	minutely_forecast.data[95].type	rain
+UAPI 附加详情	minutely_forecast.data[96].time	2026-10-09T13:28:20+08:00
+UAPI 附加详情	minutely_forecast.data[96].precip	0
+UAPI 附加详情	minutely_forecast.data[96].type	rain
+UAPI 附加详情	minutely_forecast.data[97].time	2026-10-09T13:30:20+08:00
+UAPI 附加详情	minutely_forecast.data[97].precip	0
+UAPI 附加详情	minutely_forecast.data[97].type	rain
+UAPI 附加详情	minutely_forecast.data[98].time	2026-10-09T13:32:20+08:00
+UAPI 附加详情	minutely_forecast.data[98].precip	0
+UAPI 附加详情	minutely_forecast.data[98].type	rain
+UAPI 附加详情	minutely_forecast.data[99].time	2026-10-09T13:34:20+08:00
+UAPI 附加详情	minutely_forecast.data[99].precip	0
+UAPI 附加详情	minutely_forecast.data[99].type	rain
+UAPI 附加详情	minutely_forecast.data[100].time	2026-10-09T13:36:20+08:00
+UAPI 附加详情	minutely_forecast.data[100].precip	0
+UAPI 附加详情	minutely_forecast.data[100].type	rain
+UAPI 附加详情	minutely_forecast.data[101].time	2026-10-09T13:38:20+08:00
+UAPI 附加详情	minutely_forecast.data[101].precip	0
+UAPI 附加详情	minutely_forecast.data[101].type	rain
+UAPI 附加详情	minutely_forecast.data[102].time	2026-10-09T13:40:20+08:00
+UAPI 附加详情	minutely_forecast.data[102].precip	0
+UAPI 附加详情	minutely_forecast.data[102].type	rain
+UAPI 附加详情	minutely_forecast.data[103].time	2026-10-09T13:42:20+08:00
+UAPI 附加详情	minutely_forecast.data[103].precip	0
+UAPI 附加详情	minutely_forecast.data[103].type	rain
+UAPI 附加详情	minutely_forecast.data[104].time	2026-10-09T13:44:20+08:00
+UAPI 附加详情	minutely_forecast.data[104].precip	0
+UAPI 附加详情	minutely_forecast.data[104].type	rain
+UAPI 附加详情	minutely_forecast.data[105].time	2026-10-09T13:46:20+08:00
+UAPI 附加详情	minutely_forecast.data[105].precip	0
+UAPI 附加详情	minutely_forecast.data[105].type	rain
+UAPI 附加详情	minutely_forecast.data[106].time	2026-10-09T13:48:20+08:00
+UAPI 附加详情	minutely_forecast.data[106].precip	0
+UAPI 附加详情	minutely_forecast.data[106].type	rain
+UAPI 附加详情	minutely_forecast.data[107].time	2026-10-09T13:50:20+08:00
+UAPI 附加详情	minutely_forecast.data[107].precip	0
+UAPI 附加详情	minutely_forecast.data[107].type	rain
+UAPI 附加详情	minutely_forecast.data[108].time	2026-10-09T13:52:20+08:00
+UAPI 附加详情	minutely_forecast.data[108].precip	0
+UAPI 附加详情	minutely_forecast.data[108].type	rain
+UAPI 附加详情	minutely_forecast.data[109].time	2026-10-09T13:54:20+08:00
+UAPI 附加详情	minutely_forecast.data[109].precip	0
+UAPI 附加详情	minutely_forecast.data[109].type	rain
+UAPI 附加详情	minutely_forecast.data[110].time	2026-10-09T13:56:20+08:00
+UAPI 附加详情	minutely_forecast.data[110].precip	0
+UAPI 附加详情	minutely_forecast.data[110].type	rain
+UAPI 附加详情	minutely_forecast.data[111].time	2026-10-09T13:58:20+08:00
+UAPI 附加详情	minutely_forecast.data[111].precip	0
+UAPI 附加详情	minutely_forecast.data[111].type	rain
+UAPI 附加详情	minutely_forecast.data[112].time	2026-10-09T14:00:20+08:00
+UAPI 附加详情	minutely_forecast.data[112].precip	0
+UAPI 附加详情	minutely_forecast.data[112].type	rain
+UAPI 附加详情	minutely_forecast.data[113].time	2026-10-09T14:02:20+08:00
+UAPI 附加详情	minutely_forecast.data[113].precip	0
+UAPI 附加详情	minutely_forecast.data[113].type	rain
+UAPI 附加详情	minutely_forecast.data[114].time	2026-10-09T14:04:20+08:00
+UAPI 附加详情	minutely_forecast.data[114].precip	0
+UAPI 附加详情	minutely_forecast.data[114].type	rain
+UAPI 附加详情	minutely_forecast.data[115].time	2026-10-09T14:06:20+08:00
+UAPI 附加详情	minutely_forecast.data[115].precip	0
+UAPI 附加详情	minutely_forecast.data[115].type	rain
+UAPI 附加详情	minutely_forecast.data[116].time	2026-10-09T14:08:20+08:00
+UAPI 附加详情	minutely_forecast.data[116].precip	0
+UAPI 附加详情	minutely_forecast.data[116].type	rain
+UAPI 附加详情	minutely_forecast.data[117].time	2026-10-09T14:10:20+08:00
+UAPI 附加详情	minutely_forecast.data[117].precip	0
+UAPI 附加详情	minutely_forecast.data[117].type	rain
+UAPI 附加详情	minutely_forecast.data[118].time	2026-10-09T14:12:20+08:00
+UAPI 附加详情	minutely_forecast.data[118].precip	0
+UAPI 附加详情	minutely_forecast.data[118].type	rain
+UAPI 附加详情	minutely_forecast.data[119].time	2026-10-09T14:14:20+08:00
+UAPI 附加详情	minutely_forecast.data[119].precip	0
+UAPI 附加详情	minutely_forecast.data[119].type	rain
+
+【UAPI 全部附加详情：沈阳市 · 中国 / 辽宁省】
+模块	字段	返回值
+逐日预报 2026-10-09	date	2026-10-09
+逐日预报 2026-10-09	week	星期五
+逐日预报 2026-10-09	temp_max	27
+逐日预报 2026-10-09	temp_min	9
+逐日预报 2026-10-09	weather_day	晴
+逐日预报 2026-10-09	weather_night	多云
+逐日预报 2026-10-09	wind_dir_day	南风
+逐日预报 2026-10-09	wind_dir_night	南风
+逐日预报 2026-10-09	wind_scale_day	3级
+逐日预报 2026-10-09	wind_scale_night	3级
+逐日预报 2026-10-09	humidity	61
+逐日预报 2026-10-09	precip	0
+逐日预报 2026-10-09	pop	0
+逐日预报 2026-10-09	cloud	13
+逐日预报 2026-10-09	uv_index	4
+逐日预报 2026-10-09	sunrise	05:52
+逐日预报 2026-10-09	sunset	17:16
+逐日预报 2026-10-10	date	2026-10-10
+逐日预报 2026-10-10	week	星期六
+逐日预报 2026-10-10	temp_max	23
+逐日预报 2026-10-10	temp_min	8
+逐日预报 2026-10-10	weather_day	多云
+逐日预报 2026-10-10	weather_night	晴
+逐日预报 2026-10-10	wind_dir_day	南风
+逐日预报 2026-10-10	wind_dir_night	南风
+逐日预报 2026-10-10	wind_scale_day	2级
+逐日预报 2026-10-10	wind_scale_night	2级
+逐日预报 2026-10-10	humidity	69
+逐日预报 2026-10-10	precip	0
+逐日预报 2026-10-10	pop	0
+逐日预报 2026-10-10	cloud	71
+逐日预报 2026-10-10	uv_index	3
+逐日预报 2026-10-10	sunrise	05:53
+逐日预报 2026-10-10	sunset	17:14
+逐日预报 2026-10-11	date	2026-10-11
+逐日预报 2026-10-11	week	星期日
+逐日预报 2026-10-11	temp_max	24
+逐日预报 2026-10-11	temp_min	11
+逐日预报 2026-10-11	weather_day	晴
+逐日预报 2026-10-11	weather_night	多云
+逐日预报 2026-10-11	wind_dir_day	南风
+逐日预报 2026-10-11	wind_dir_night	南风
+逐日预报 2026-10-11	wind_scale_day	1级
+逐日预报 2026-10-11	wind_scale_night	1级
+逐日预报 2026-10-11	humidity	68
+逐日预报 2026-10-11	precip	0
+逐日预报 2026-10-11	pop	0
+逐日预报 2026-10-11	cloud	13
+逐日预报 2026-10-11	uv_index	4
+逐日预报 2026-10-11	sunrise	05:54
+逐日预报 2026-10-11	sunset	17:13
+逐日预报 2026-10-12	date	2026-10-12
+逐日预报 2026-10-12	week	星期一
+逐日预报 2026-10-12	temp_max	25
+逐日预报 2026-10-12	temp_min	9
+逐日预报 2026-10-12	weather_day	多云
+逐日预报 2026-10-12	weather_night	多云
+逐日预报 2026-10-12	wind_dir_day	南风
+逐日预报 2026-10-12	wind_dir_night	南风
+逐日预报 2026-10-12	wind_scale_day	3级
+逐日预报 2026-10-12	wind_scale_night	3级
+逐日预报 2026-10-12	humidity	61
+逐日预报 2026-10-12	precip	0
+逐日预报 2026-10-12	pop	0
+逐日预报 2026-10-12	cloud	71
+逐日预报 2026-10-12	uv_index	3
+逐日预报 2026-10-12	sunrise	05:55
+逐日预报 2026-10-12	sunset	17:11
+逐日预报 2026-10-13	date	2026-10-13
+逐日预报 2026-10-13	week	星期二
+逐日预报 2026-10-13	temp_max	17
+逐日预报 2026-10-13	temp_min	2
+逐日预报 2026-10-13	weather_day	多云
+逐日预报 2026-10-13	weather_night	晴
+逐日预报 2026-10-13	wind_dir_day	南风
+逐日预报 2026-10-13	wind_dir_night	南风
+逐日预报 2026-10-13	wind_scale_day	3级
+逐日预报 2026-10-13	wind_scale_night	3级
+逐日预报 2026-10-13	humidity	54
+逐日预报 2026-10-13	precip	0
+逐日预报 2026-10-13	pop	0
+逐日预报 2026-10-13	cloud	71
+逐日预报 2026-10-13	uv_index	3
+逐日预报 2026-10-13	sunrise	05:56
+逐日预报 2026-10-13	sunset	17:09
+逐日预报 2026-10-14	date	2026-10-14
+逐日预报 2026-10-14	week	星期三
+逐日预报 2026-10-14	temp_max	18
+逐日预报 2026-10-14	temp_min	7
+逐日预报 2026-10-14	weather_day	晴
+逐日预报 2026-10-14	weather_night	多云
+逐日预报 2026-10-14	wind_dir_day	南风
+逐日预报 2026-10-14	wind_dir_night	南风
+逐日预报 2026-10-14	wind_scale_day	2级
+逐日预报 2026-10-14	wind_scale_night	2级
+逐日预报 2026-10-14	humidity	43
+逐日预报 2026-10-14	precip	0
+逐日预报 2026-10-14	pop	0
+逐日预报 2026-10-14	cloud	13
+逐日预报 2026-10-14	uv_index	4
+逐日预报 2026-10-14	sunrise	05:57
+逐日预报 2026-10-14	sunset	17:08
+逐日预报 2026-10-15	date	2026-10-15
+逐日预报 2026-10-15	week	星期四
+逐日预报 2026-10-15	temp_max	20
+逐日预报 2026-10-15	temp_min	8
+逐日预报 2026-10-15	weather_day	雷阵雨
+逐日预报 2026-10-15	weather_night	多云
+逐日预报 2026-10-15	wind_dir_day	南风
+逐日预报 2026-10-15	wind_dir_night	南风
+逐日预报 2026-10-15	wind_scale_day	3级
+逐日预报 2026-10-15	wind_scale_night	3级
+逐日预报 2026-10-15	humidity	53
+逐日预报 2026-10-15	precip	1.4
+逐日预报 2026-10-15	pop	80
+逐日预报 2026-10-15	cloud	95
+逐日预报 2026-10-15	uv_index	3
+逐日预报 2026-10-15	sunrise	05:58
+逐日预报 2026-10-15	sunset	17:06
+逐小时 2026-10-09 10:05:08	time	2026-10-09 10:05:08
+逐小时 2026-10-09 10:05:08	temperature	21
+逐小时 2026-10-09 10:05:08	weather	晴
+逐小时 2026-10-09 10:05:08	wind_direction	南风
+逐小时 2026-10-09 10:05:08	wind_speed	27
+逐小时 2026-10-09 10:05:08	wind_scale	4级
+逐小时 2026-10-09 10:05:08	humidity	50
+逐小时 2026-10-09 10:05:08	feels_like	17
+逐小时 2026-10-09 10:05:08	visibility	30
+逐小时 2026-10-09 11:00:00	time	2026-10-09 11:00:00
+逐小时 2026-10-09 11:00:00	temperature	21
+逐小时 2026-10-09 11:00:00	weather	晴
+逐小时 2026-10-09 11:00:00	wind_direction	西南风
+逐小时 2026-10-09 11:00:00	wind_speed	32
+逐小时 2026-10-09 11:00:00	wind_scale	5级
+逐小时 2026-10-09 11:00:00	humidity	42
+逐小时 2026-10-09 11:00:00	precip	0
+逐小时 2026-10-09 11:00:00	feels_like	17
+逐小时 2026-10-09 11:00:00	visibility	17.6
+逐小时 2026-10-09 11:00:00	pop	0
+逐小时 2026-10-09 12:00:00	time	2026-10-09 12:00:00
+逐小时 2026-10-09 12:00:00	temperature	21
+逐小时 2026-10-09 12:00:00	weather	晴
+逐小时 2026-10-09 12:00:00	wind_direction	西南风
+逐小时 2026-10-09 12:00:00	wind_speed	32
+逐小时 2026-10-09 12:00:00	wind_scale	5级
+逐小时 2026-10-09 12:00:00	humidity	36
+逐小时 2026-10-09 12:00:00	precip	0
+逐小时 2026-10-09 12:00:00	feels_like	24
+逐小时 2026-10-09 12:00:00	visibility	22.6
+逐小时 2026-10-09 12:00:00	pop	0
+逐小时 2026-10-09 13:00:00	time	2026-10-09 13:00:00
+逐小时 2026-10-09 13:00:00	temperature	23
+逐小时 2026-10-09 13:00:00	weather	晴
+逐小时 2026-10-09 13:00:00	wind_direction	西南风
+逐小时 2026-10-09 13:00:00	wind_speed	32
+逐小时 2026-10-09 13:00:00	wind_scale	5级
+逐小时 2026-10-09 13:00:00	humidity	32
+逐小时 2026-10-09 13:00:00	precip	0
+逐小时 2026-10-09 13:00:00	feels_like	27
+逐小时 2026-10-09 13:00:00	visibility	22.6
+逐小时 2026-10-09 13:00:00	pop	0
+逐小时 2026-10-09 14:00:00	time	2026-10-09 14:00:00
+逐小时 2026-10-09 14:00:00	temperature	24
+逐小时 2026-10-09 14:00:00	weather	晴
+逐小时 2026-10-09 14:00:00	wind_direction	西南风
+逐小时 2026-10-09 14:00:00	wind_speed	32
+逐小时 2026-10-09 14:00:00	wind_scale	5级
+逐小时 2026-10-09 14:00:00	humidity	29
+逐小时 2026-10-09 14:00:00	precip	0
+逐小时 2026-10-09 14:00:00	feels_like	27
+逐小时 2026-10-09 14:00:00	visibility	17.6
+逐小时 2026-10-09 14:00:00	pop	0
+逐小时 2026-10-09 15:00:00	time	2026-10-09 15:00:00
+逐小时 2026-10-09 15:00:00	temperature	25
+逐小时 2026-10-09 15:00:00	weather	晴
+逐小时 2026-10-09 15:00:00	wind_direction	西南风
+逐小时 2026-10-09 15:00:00	wind_speed	32
+逐小时 2026-10-09 15:00:00	wind_scale	5级
+逐小时 2026-10-09 15:00:00	humidity	29
+逐小时 2026-10-09 15:00:00	precip	0
+逐小时 2026-10-09 15:00:00	feels_like	23
+逐小时 2026-10-09 15:00:00	visibility	17.6
+逐小时 2026-10-09 15:00:00	pop	0
+逐小时 2026-10-09 16:00:00	time	2026-10-09 16:00:00
+逐小时 2026-10-09 16:00:00	temperature	27
+逐小时 2026-10-09 16:00:00	weather	晴
+逐小时 2026-10-09 16:00:00	wind_direction	西南风
+逐小时 2026-10-09 16:00:00	wind_speed	32
+逐小时 2026-10-09 16:00:00	wind_scale	5级
+逐小时 2026-10-09 16:00:00	humidity	32
+逐小时 2026-10-09 16:00:00	precip	0
+逐小时 2026-10-09 16:00:00	feels_like	22
+逐小时 2026-10-09 16:00:00	visibility	17.6
+逐小时 2026-10-09 16:00:00	pop	0
+逐小时 2026-10-09 17:00:00	time	2026-10-09 17:00:00
+逐小时 2026-10-09 17:00:00	temperature	24
+逐小时 2026-10-09 17:00:00	weather	晴
+逐小时 2026-10-09 17:00:00	wind_direction	西南风
+逐小时 2026-10-09 17:00:00	wind_speed	28
+逐小时 2026-10-09 17:00:00	wind_scale	5级
+逐小时 2026-10-09 17:00:00	humidity	38
+逐小时 2026-10-09 17:00:00	precip	0
+逐小时 2026-10-09 17:00:00	feels_like	21
+逐小时 2026-10-09 17:00:00	visibility	17.6
+逐小时 2026-10-09 17:00:00	pop	0
+逐小时 2026-10-09 18:00:00	time	2026-10-09 18:00:00
+逐小时 2026-10-09 18:00:00	temperature	20
+逐小时 2026-10-09 18:00:00	weather	晴
+逐小时 2026-10-09 18:00:00	wind_direction	西南风
+逐小时 2026-10-09 18:00:00	wind_speed	28
+逐小时 2026-10-09 18:00:00	wind_scale	5级
+逐小时 2026-10-09 18:00:00	humidity	44
+逐小时 2026-10-09 18:00:00	precip	0
+逐小时 2026-10-09 18:00:00	feels_like	17
+逐小时 2026-10-09 18:00:00	visibility	17.6
+逐小时 2026-10-09 18:00:00	pop	0
+逐小时 2026-10-09 19:00:00	time	2026-10-09 19:00:00
+逐小时 2026-10-09 19:00:00	temperature	20
+逐小时 2026-10-09 19:00:00	weather	晴
+逐小时 2026-10-09 19:00:00	wind_direction	西南风
+逐小时 2026-10-09 19:00:00	wind_speed	28
+逐小时 2026-10-09 19:00:00	wind_scale	5级
+逐小时 2026-10-09 19:00:00	humidity	50
+逐小时 2026-10-09 19:00:00	precip	0
+逐小时 2026-10-09 19:00:00	feels_like	15
+逐小时 2026-10-09 19:00:00	visibility	17.6
+逐小时 2026-10-09 19:00:00	pop	0
+逐小时 2026-10-09 20:00:00	time	2026-10-09 20:00:00
+逐小时 2026-10-09 20:00:00	temperature	16
+逐小时 2026-10-09 20:00:00	weather	晴
+逐小时 2026-10-09 20:00:00	wind_direction	南风
+逐小时 2026-10-09 20:00:00	wind_speed	28
+逐小时 2026-10-09 20:00:00	wind_scale	5级
+逐小时 2026-10-09 20:00:00	humidity	56
+逐小时 2026-10-09 20:00:00	precip	0
+逐小时 2026-10-09 20:00:00	feels_like	13
+逐小时 2026-10-09 20:00:00	visibility	17.6
+逐小时 2026-10-09 20:00:00	pop	0
+逐小时 2026-10-09 21:00:00	time	2026-10-09 21:00:00
+逐小时 2026-10-09 21:00:00	temperature	15
+逐小时 2026-10-09 21:00:00	weather	多云
+逐小时 2026-10-09 21:00:00	wind_direction	南风
+逐小时 2026-10-09 21:00:00	wind_speed	21
+逐小时 2026-10-09 21:00:00	wind_scale	4级
+逐小时 2026-10-09 21:00:00	humidity	64
+逐小时 2026-10-09 21:00:00	precip	0
+逐小时 2026-10-09 21:00:00	feels_like	12
+逐小时 2026-10-09 21:00:00	visibility	17.6
+逐小时 2026-10-09 21:00:00	pop	0
+逐小时 2026-10-09 22:00:00	time	2026-10-09 22:00:00
+逐小时 2026-10-09 22:00:00	temperature	15
+逐小时 2026-10-09 22:00:00	weather	多云
+逐小时 2026-10-09 22:00:00	wind_direction	西南风
+逐小时 2026-10-09 22:00:00	wind_speed	14
+逐小时 2026-10-09 22:00:00	wind_scale	3级
+逐小时 2026-10-09 22:00:00	humidity	70
+逐小时 2026-10-09 22:00:00	precip	0
+逐小时 2026-10-09 22:00:00	feels_like	11
+逐小时 2026-10-09 22:00:00	visibility	17.6
+逐小时 2026-10-09 22:00:00	pop	0
+逐小时 2026-10-09 23:00:00	time	2026-10-09 23:00:00
+逐小时 2026-10-09 23:00:00	temperature	13
+逐小时 2026-10-09 23:00:00	weather	多云
+逐小时 2026-10-09 23:00:00	wind_direction	南风
+逐小时 2026-10-09 23:00:00	wind_speed	7
+逐小时 2026-10-09 23:00:00	wind_scale	2级
+逐小时 2026-10-09 23:00:00	humidity	76
+逐小时 2026-10-09 23:00:00	precip	0
+逐小时 2026-10-09 23:00:00	feels_like	11
+逐小时 2026-10-09 23:00:00	visibility	17.6
+逐小时 2026-10-09 23:00:00	pop	0
+逐小时 2026-10-10 00:00:00	time	2026-10-10 00:00:00
+逐小时 2026-10-10 00:00:00	temperature	13
+逐小时 2026-10-10 00:00:00	weather	多云
+逐小时 2026-10-10 00:00:00	wind_direction	西南风
+逐小时 2026-10-10 00:00:00	wind_speed	7
+逐小时 2026-10-10 00:00:00	wind_scale	2级
+逐小时 2026-10-10 00:00:00	humidity	81
+逐小时 2026-10-10 00:00:00	precip	0
+逐小时 2026-10-10 00:00:00	feels_like	10
+逐小时 2026-10-10 00:00:00	visibility	17.6
+逐小时 2026-10-10 00:00:00	pop	0
+逐小时 2026-10-10 01:00:00	time	2026-10-10 01:00:00
+逐小时 2026-10-10 01:00:00	temperature	13
+逐小时 2026-10-10 01:00:00	weather	多云
+逐小时 2026-10-10 01:00:00	wind_direction	西南风
+逐小时 2026-10-10 01:00:00	wind_speed	10
+逐小时 2026-10-10 01:00:00	wind_scale	2级
+逐小时 2026-10-10 01:00:00	humidity	85
+逐小时 2026-10-10 01:00:00	precip	0
+逐小时 2026-10-10 01:00:00	feels_like	9
+逐小时 2026-10-10 01:00:00	visibility	17.6
+逐小时 2026-10-10 01:00:00	pop	0
+逐小时 2026-10-10 02:00:00	time	2026-10-10 02:00:00
+逐小时 2026-10-10 02:00:00	temperature	13
+逐小时 2026-10-10 02:00:00	weather	多云
+逐小时 2026-10-10 02:00:00	wind_direction	南风
+逐小时 2026-10-10 02:00:00	wind_speed	10
+逐小时 2026-10-10 02:00:00	wind_scale	2级
+逐小时 2026-10-10 02:00:00	humidity	87
+逐小时 2026-10-10 02:00:00	precip	0
+逐小时 2026-10-10 02:00:00	feels_like	8
+逐小时 2026-10-10 02:00:00	visibility	17.6
+逐小时 2026-10-10 02:00:00	pop	0
+逐小时 2026-10-10 03:00:00	time	2026-10-10 03:00:00
+逐小时 2026-10-10 03:00:00	temperature	11
+逐小时 2026-10-10 03:00:00	weather	多云
+逐小时 2026-10-10 03:00:00	wind_direction	南风
+逐小时 2026-10-10 03:00:00	wind_speed	10
+逐小时 2026-10-10 03:00:00	wind_scale	2级
+逐小时 2026-10-10 03:00:00	humidity	89
+逐小时 2026-10-10 03:00:00	precip	0
+逐小时 2026-10-10 03:00:00	feels_like	8
+逐小时 2026-10-10 03:00:00	visibility	17.6
+逐小时 2026-10-10 03:00:00	pop	0
+逐小时 2026-10-10 04:00:00	time	2026-10-10 04:00:00
+逐小时 2026-10-10 04:00:00	temperature	10
+逐小时 2026-10-10 04:00:00	weather	多云
+逐小时 2026-10-10 04:00:00	wind_direction	南风
+逐小时 2026-10-10 04:00:00	wind_speed	7
+逐小时 2026-10-10 04:00:00	wind_scale	2级
+逐小时 2026-10-10 04:00:00	humidity	89
+逐小时 2026-10-10 04:00:00	precip	0
+逐小时 2026-10-10 04:00:00	feels_like	7
+逐小时 2026-10-10 04:00:00	visibility	17.6
+逐小时 2026-10-10 04:00:00	pop	0
+逐小时 2026-10-10 05:00:00	time	2026-10-10 05:00:00
+逐小时 2026-10-10 05:00:00	temperature	9
+逐小时 2026-10-10 05:00:00	weather	多云
+逐小时 2026-10-10 05:00:00	wind_direction	南风
+逐小时 2026-10-10 05:00:00	wind_speed	7
+逐小时 2026-10-10 05:00:00	wind_scale	2级
+逐小时 2026-10-10 05:00:00	humidity	90
+逐小时 2026-10-10 05:00:00	precip	0
+逐小时 2026-10-10 05:00:00	feels_like	7
+逐小时 2026-10-10 05:00:00	visibility	17.6
+逐小时 2026-10-10 05:00:00	pop	0
+逐小时 2026-10-10 06:00:00	time	2026-10-10 06:00:00
+逐小时 2026-10-10 06:00:00	temperature	9
+逐小时 2026-10-10 06:00:00	weather	多云
+逐小时 2026-10-10 06:00:00	wind_direction	南风
+逐小时 2026-10-10 06:00:00	wind_speed	10
+逐小时 2026-10-10 06:00:00	wind_scale	2级
+逐小时 2026-10-10 06:00:00	humidity	95
+逐小时 2026-10-10 06:00:00	precip	0
+逐小时 2026-10-10 06:00:00	feels_like	8
+逐小时 2026-10-10 06:00:00	visibility	17.6
+逐小时 2026-10-10 06:00:00	pop	0
+逐小时 2026-10-10 07:00:00	time	2026-10-10 07:00:00
+逐小时 2026-10-10 07:00:00	temperature	9
+逐小时 2026-10-10 07:00:00	weather	多云
+逐小时 2026-10-10 07:00:00	wind_direction	南风
+逐小时 2026-10-10 07:00:00	wind_speed	10
+逐小时 2026-10-10 07:00:00	wind_scale	2级
+逐小时 2026-10-10 07:00:00	humidity	83
+逐小时 2026-10-10 07:00:00	precip	0
+逐小时 2026-10-10 07:00:00	feels_like	10
+逐小时 2026-10-10 07:00:00	visibility	17.6
+逐小时 2026-10-10 07:00:00	pop	0
+逐小时 2026-10-10 08:00:00	time	2026-10-10 08:00:00
+逐小时 2026-10-10 08:00:00	temperature	8
+逐小时 2026-10-10 08:00:00	weather	多云
+逐小时 2026-10-10 08:00:00	wind_direction	南风
+逐小时 2026-10-10 08:00:00	wind_speed	10
+逐小时 2026-10-10 08:00:00	wind_scale	2级
+逐小时 2026-10-10 08:00:00	humidity	73
+逐小时 2026-10-10 08:00:00	precip	0
+逐小时 2026-10-10 08:00:00	feels_like	12
+逐小时 2026-10-10 08:00:00	visibility	17.6
+逐小时 2026-10-10 08:00:00	pop	0
+逐小时 2026-10-10 09:00:00	time	2026-10-10 09:00:00
+逐小时 2026-10-10 09:00:00	temperature	8
+逐小时 2026-10-10 09:00:00	weather	多云
+逐小时 2026-10-10 09:00:00	wind_direction	西南风
+逐小时 2026-10-10 09:00:00	wind_speed	16
+逐小时 2026-10-10 09:00:00	wind_scale	3级
+逐小时 2026-10-10 09:00:00	humidity	30
+逐小时 2026-10-10 09:00:00	precip	0
+逐小时 2026-10-10 09:00:00	feels_like	15
+逐小时 2026-10-10 09:00:00	visibility	17.6
+逐小时 2026-10-10 09:00:00	pop	0
+UAPI 附加详情	province	辽宁省
+UAPI 附加详情	city	沈阳市
+UAPI 附加详情	adcode	210100
+UAPI 附加详情	weather	晴
+UAPI 附加详情	weather_icon	100
+UAPI 附加详情	temperature	21
+UAPI 附加详情	wind_direction	南风
+UAPI 附加详情	wind_power	4级
+UAPI 附加详情	humidity	50
+UAPI 附加详情	report_time	11 分钟前发布
+UAPI 附加详情	temp_max	27
+UAPI 附加详情	temp_min	9
+UAPI 附加详情	feels_like	17
+UAPI 附加详情	visibility	30
+UAPI 附加详情	pressure	1016
+UAPI 附加详情	uv	4
+UAPI 附加详情	aqi	53
+UAPI 附加详情	aqi_level	2
+UAPI 附加详情	aqi_category	良
+UAPI 附加详情	aqi_primary	PM10
+UAPI 附加详情	air_pollutants.pm25	33
+UAPI 附加详情	air_pollutants.pm10	54
+UAPI 附加详情	air_pollutants.o3	89
+UAPI 附加详情	air_pollutants.no2	29
+UAPI 附加详情	air_pollutants.so2	17
+UAPI 附加详情	precipitation	0
+UAPI 附加详情	cloud	13
+UAPI 附加详情	life_indices.clothing.level	较舒适
+UAPI 附加详情	life_indices.clothing.brief	微凉
+UAPI 附加详情	life_indices.clothing.advice	建议穿薄外套、卫衣或长袖衬衫
+UAPI 附加详情	life_indices.uv.level	中等
+UAPI 附加详情	life_indices.uv.brief	中等
+UAPI 附加详情	life_indices.uv.advice	紫外线中等，建议涂抹SPF15+防晒霜，戴帽子
+UAPI 附加详情	life_indices.car_wash.level	非常适宜
+UAPI 附加详情	life_indices.car_wash.brief	极佳
+UAPI 附加详情	life_indices.car_wash.advice	天气晴好，非常适合洗车，洗后能保持较长时间
+UAPI 附加详情	life_indices.drying.level	非常适宜
+UAPI 附加详情	life_indices.drying.brief	极佳
+UAPI 附加详情	life_indices.drying.advice	天气晴好干燥，非常适合晾晒衣物和被褥
+UAPI 附加详情	life_indices.air_conditioner.level	可制热
+UAPI 附加详情	life_indices.air_conditioner.brief	偏冷
+UAPI 附加详情	life_indices.air_conditioner.advice	室内偏冷，可考虑开启空调制热
+UAPI 附加详情	life_indices.cold_risk.level	中等
+UAPI 附加详情	life_indices.cold_risk.brief	易发
+UAPI 附加详情	life_indices.cold_risk.advice	感冒风险中等，注意保暖和作息规律
+UAPI 附加详情	life_indices.exercise.level	非常适宜
+UAPI 附加详情	life_indices.exercise.brief	极佳
+UAPI 附加详情	life_indices.exercise.advice	天气非常适合户外运动，尽情享受吧
+UAPI 附加详情	life_indices.comfort.level	舒适
+UAPI 附加详情	life_indices.comfort.brief	舒适
+UAPI 附加详情	life_indices.comfort.advice	体感舒适，非常宜人
+UAPI 附加详情	life_indices.travel.level	适宜
+UAPI 附加详情	life_indices.travel.brief	较好
+UAPI 附加详情	life_indices.travel.advice	空气质量一般，敏感人群出行时建议佩戴口罩
+UAPI 附加详情	life_indices.fishing.level	极适宜
+UAPI 附加详情	life_indices.fishing.brief	爆护
+UAPI 附加详情	life_indices.fishing.advice	气压稳定温度适宜，绝佳钓鱼天气，鱼口大开
+UAPI 附加详情	life_indices.allergy.level	易
+UAPI 附加详情	life_indices.allergy.brief	偏高
+UAPI 附加详情	life_indices.allergy.advice	过敏风险较高，建议佩戴口罩，回家后清洗面部
+UAPI 附加详情	life_indices.sunscreen.level	SPF15
+UAPI 附加详情	life_indices.sunscreen.brief	中等
+UAPI 附加详情	life_indices.sunscreen.advice	紫外线中等，建议涂抹SPF15防晒霜
+UAPI 附加详情	life_indices.mood.level	极佳
+UAPI 附加详情	life_indices.mood.brief	愉悦
+UAPI 附加详情	life_indices.mood.advice	阳光明媚气候宜人，心情指数极佳，适合社交和户外活动
+UAPI 附加详情	life_indices.beer.level	适量
+UAPI 附加详情	life_indices.beer.brief	温暖
+UAPI 附加详情	life_indices.beer.advice	温度适中，小酌一杯别有风味
+UAPI 附加详情	life_indices.umbrella.level	不需要
+UAPI 附加详情	life_indices.umbrella.brief	晴好
+UAPI 附加详情	life_indices.umbrella.advice	天气良好，无需携带雨伞
+UAPI 附加详情	life_indices.traffic.level	畅通
+UAPI 附加详情	life_indices.traffic.brief	极佳
+UAPI 附加详情	life_indices.traffic.advice	天气晴好能见度高，道路通行条件极佳
+UAPI 附加详情	life_indices.air_purifier.level	建议开启
+UAPI 附加详情	life_indices.air_purifier.brief	轻度
+UAPI 附加详情	life_indices.air_purifier.advice	空气质量一般，敏感人群建议开启净化器
+UAPI 附加详情	life_indices.pollen.level	极高
+UAPI 附加详情	life_indices.pollen.brief	极高
+UAPI 附加详情	life_indices.pollen.advice	花粉浓度极高，过敏者务必佩戴口罩，尽量避免户外活动
+UAPI 附加详情	minutely_precip.summary	未来两小时不会降雨，可以放心出门
+UAPI 附加详情	minutely_precip.update_time	2026-10-09T10:16:20+08:00
+UAPI 附加详情	minutely_precip.data[0].time	2026-10-09T10:16:20+08:00
+UAPI 附加详情	minutely_precip.data[0].precip	0
+UAPI 附加详情	minutely_precip.data[0].type	rain
+UAPI 附加详情	minutely_precip.data[1].time	2026-10-09T10:18:20+08:00
+UAPI 附加详情	minutely_precip.data[1].precip	0
+UAPI 附加详情	minutely_precip.data[1].type	rain
+UAPI 附加详情	minutely_precip.data[2].time	2026-10-09T10:20:20+08:00
+UAPI 附加详情	minutely_precip.data[2].precip	0
+UAPI 附加详情	minutely_precip.data[2].type	rain
+UAPI 附加详情	minutely_precip.data[3].time	2026-10-09T10:22:20+08:00
+UAPI 附加详情	minutely_precip.data[3].precip	0
+UAPI 附加详情	minutely_precip.data[3].type	rain
+UAPI 附加详情	minutely_precip.data[4].time	2026-10-09T10:24:20+08:00
+UAPI 附加详情	minutely_precip.data[4].precip	0
+UAPI 附加详情	minutely_precip.data[4].type	rain
+UAPI 附加详情	minutely_precip.data[5].time	2026-10-09T10:26:20+08:00
+UAPI 附加详情	minutely_precip.data[5].precip	0
+UAPI 附加详情	minutely_precip.data[5].type	rain
+UAPI 附加详情	minutely_precip.data[6].time	2026-10-09T10:28:20+08:00
+UAPI 附加详情	minutely_precip.data[6].precip	0
+UAPI 附加详情	minutely_precip.data[6].type	rain
+UAPI 附加详情	minutely_precip.data[7].time	2026-10-09T10:30:20+08:00
+UAPI 附加详情	minutely_precip.data[7].precip	0
+UAPI 附加详情	minutely_precip.data[7].type	rain
+UAPI 附加详情	minutely_precip.data[8].time	2026-10-09T10:32:20+08:00
+UAPI 附加详情	minutely_precip.data[8].precip	0
+UAPI 附加详情	minutely_precip.data[8].type	rain
+UAPI 附加详情	minutely_precip.data[9].time	2026-10-09T10:34:20+08:00
+UAPI 附加详情	minutely_precip.data[9].precip	0
+UAPI 附加详情	minutely_precip.data[9].type	rain
+UAPI 附加详情	minutely_precip.data[10].time	2026-10-09T10:36:20+08:00
+UAPI 附加详情	minutely_precip.data[10].precip	0
+UAPI 附加详情	minutely_precip.data[10].type	rain
+UAPI 附加详情	minutely_precip.data[11].time	2026-10-09T10:38:20+08:00
+UAPI 附加详情	minutely_precip.data[11].precip	0
+UAPI 附加详情	minutely_precip.data[11].type	rain
+UAPI 附加详情	minutely_precip.data[12].time	2026-10-09T10:40:20+08:00
+UAPI 附加详情	minutely_precip.data[12].precip	0
+UAPI 附加详情	minutely_precip.data[12].type	rain
+UAPI 附加详情	minutely_precip.data[13].time	2026-10-09T10:42:20+08:00
+UAPI 附加详情	minutely_precip.data[13].precip	0
+UAPI 附加详情	minutely_precip.data[13].type	rain
+UAPI 附加详情	minutely_precip.data[14].time	2026-10-09T10:44:20+08:00
+UAPI 附加详情	minutely_precip.data[14].precip	0
+UAPI 附加详情	minutely_precip.data[14].type	rain
+UAPI 附加详情	minutely_precip.data[15].time	2026-10-09T10:46:20+08:00
+UAPI 附加详情	minutely_precip.data[15].precip	0
+UAPI 附加详情	minutely_precip.data[15].type	rain
+UAPI 附加详情	minutely_precip.data[16].time	2026-10-09T10:48:20+08:00
+UAPI 附加详情	minutely_precip.data[16].precip	0
+UAPI 附加详情	minutely_precip.data[16].type	rain
+UAPI 附加详情	minutely_precip.data[17].time	2026-10-09T10:50:20+08:00
+UAPI 附加详情	minutely_precip.data[17].precip	0
+UAPI 附加详情	minutely_precip.data[17].type	rain
+UAPI 附加详情	minutely_precip.data[18].time	2026-10-09T10:52:20+08:00
+UAPI 附加详情	minutely_precip.data[18].precip	0
+UAPI 附加详情	minutely_precip.data[18].type	rain
+UAPI 附加详情	minutely_precip.data[19].time	2026-10-09T10:54:20+08:00
+UAPI 附加详情	minutely_precip.data[19].precip	0
+UAPI 附加详情	minutely_precip.data[19].type	rain
+UAPI 附加详情	minutely_precip.data[20].time	2026-10-09T10:56:20+08:00
+UAPI 附加详情	minutely_precip.data[20].precip	0
+UAPI 附加详情	minutely_precip.data[20].type	rain
+UAPI 附加详情	minutely_precip.data[21].time	2026-10-09T10:58:20+08:00
+UAPI 附加详情	minutely_precip.data[21].precip	0
+UAPI 附加详情	minutely_precip.data[21].type	rain
+UAPI 附加详情	minutely_precip.data[22].time	2026-10-09T11:00:20+08:00
+UAPI 附加详情	minutely_precip.data[22].precip	0
+UAPI 附加详情	minutely_precip.data[22].type	rain
+UAPI 附加详情	minutely_precip.data[23].time	2026-10-09T11:02:20+08:00
+UAPI 附加详情	minutely_precip.data[23].precip	0
+UAPI 附加详情	minutely_precip.data[23].type	rain
+UAPI 附加详情	minutely_precip.data[24].time	2026-10-09T11:04:20+08:00
+UAPI 附加详情	minutely_precip.data[24].precip	0
+UAPI 附加详情	minutely_precip.data[24].type	rain
+UAPI 附加详情	minutely_precip.data[25].time	2026-10-09T11:06:20+08:00
+UAPI 附加详情	minutely_precip.data[25].precip	0
+UAPI 附加详情	minutely_precip.data[25].type	rain
+UAPI 附加详情	minutely_precip.data[26].time	2026-10-09T11:08:20+08:00
+UAPI 附加详情	minutely_precip.data[26].precip	0
+UAPI 附加详情	minutely_precip.data[26].type	rain
+UAPI 附加详情	minutely_precip.data[27].time	2026-10-09T11:10:20+08:00
+UAPI 附加详情	minutely_precip.data[27].precip	0
+UAPI 附加详情	minutely_precip.data[27].type	rain
+UAPI 附加详情	minutely_precip.data[28].time	2026-10-09T11:12:20+08:00
+UAPI 附加详情	minutely_precip.data[28].precip	0
+UAPI 附加详情	minutely_precip.data[28].type	rain
+UAPI 附加详情	minutely_precip.data[29].time	2026-10-09T11:14:20+08:00
+UAPI 附加详情	minutely_precip.data[29].precip	0
+UAPI 附加详情	minutely_precip.data[29].type	rain
+UAPI 附加详情	minutely_precip.data[30].time	2026-10-09T11:16:20+08:00
+UAPI 附加详情	minutely_precip.data[30].precip	0
+UAPI 附加详情	minutely_precip.data[30].type	rain
+UAPI 附加详情	minutely_precip.data[31].time	2026-10-09T11:18:20+08:00
+UAPI 附加详情	minutely_precip.data[31].precip	0
+UAPI 附加详情	minutely_precip.data[31].type	rain
+UAPI 附加详情	minutely_precip.data[32].time	2026-10-09T11:20:20+08:00
+UAPI 附加详情	minutely_precip.data[32].precip	0
+UAPI 附加详情	minutely_precip.data[32].type	rain
+UAPI 附加详情	minutely_precip.data[33].time	2026-10-09T11:22:20+08:00
+UAPI 附加详情	minutely_precip.data[33].precip	0
+UAPI 附加详情	minutely_precip.data[33].type	rain
+UAPI 附加详情	minutely_precip.data[34].time	2026-10-09T11:24:20+08:00
+UAPI 附加详情	minutely_precip.data[34].precip	0
+UAPI 附加详情	minutely_precip.data[34].type	rain
+UAPI 附加详情	minutely_precip.data[35].time	2026-10-09T11:26:20+08:00
+UAPI 附加详情	minutely_precip.data[35].precip	0
+UAPI 附加详情	minutely_precip.data[35].type	rain
+UAPI 附加详情	minutely_precip.data[36].time	2026-10-09T11:28:20+08:00
+UAPI 附加详情	minutely_precip.data[36].precip	0
+UAPI 附加详情	minutely_precip.data[36].type	rain
+UAPI 附加详情	minutely_precip.data[37].time	2026-10-09T11:30:20+08:00
+UAPI 附加详情	minutely_precip.data[37].precip	0
+UAPI 附加详情	minutely_precip.data[37].type	rain
+UAPI 附加详情	minutely_precip.data[38].time	2026-10-09T11:32:20+08:00
+UAPI 附加详情	minutely_precip.data[38].precip	0
+UAPI 附加详情	minutely_precip.data[38].type	rain
+UAPI 附加详情	minutely_precip.data[39].time	2026-10-09T11:34:20+08:00
+UAPI 附加详情	minutely_precip.data[39].precip	0
+UAPI 附加详情	minutely_precip.data[39].type	rain
+UAPI 附加详情	minutely_precip.data[40].time	2026-10-09T11:36:20+08:00
+UAPI 附加详情	minutely_precip.data[40].precip	0
+UAPI 附加详情	minutely_precip.data[40].type	rain
+UAPI 附加详情	minutely_precip.data[41].time	2026-10-09T11:38:20+08:00
+UAPI 附加详情	minutely_precip.data[41].precip	0
+UAPI 附加详情	minutely_precip.data[41].type	rain
+UAPI 附加详情	minutely_precip.data[42].time	2026-10-09T11:40:20+08:00
+UAPI 附加详情	minutely_precip.data[42].precip	0
+UAPI 附加详情	minutely_precip.data[42].type	rain
+UAPI 附加详情	minutely_precip.data[43].time	2026-10-09T11:42:20+08:00
+UAPI 附加详情	minutely_precip.data[43].precip	0
+UAPI 附加详情	minutely_precip.data[43].type	rain
+UAPI 附加详情	minutely_precip.data[44].time	2026-10-09T11:44:20+08:00
+UAPI 附加详情	minutely_precip.data[44].precip	0
+UAPI 附加详情	minutely_precip.data[44].type	rain
+UAPI 附加详情	minutely_precip.data[45].time	2026-10-09T11:46:20+08:00
+UAPI 附加详情	minutely_precip.data[45].precip	0
+UAPI 附加详情	minutely_precip.data[45].type	rain
+UAPI 附加详情	minutely_precip.data[46].time	2026-10-09T11:48:20+08:00
+UAPI 附加详情	minutely_precip.data[46].precip	0
+UAPI 附加详情	minutely_precip.data[46].type	rain
+UAPI 附加详情	minutely_precip.data[47].time	2026-10-09T11:50:20+08:00
+UAPI 附加详情	minutely_precip.data[47].precip	0
+UAPI 附加详情	minutely_precip.data[47].type	rain
+UAPI 附加详情	minutely_precip.data[48].time	2026-10-09T11:52:20+08:00
+UAPI 附加详情	minutely_precip.data[48].precip	0
+UAPI 附加详情	minutely_precip.data[48].type	rain
+UAPI 附加详情	minutely_precip.data[49].time	2026-10-09T11:54:20+08:00
+UAPI 附加详情	minutely_precip.data[49].precip	0
+UAPI 附加详情	minutely_precip.data[49].type	rain
+UAPI 附加详情	minutely_precip.data[50].time	2026-10-09T11:56:20+08:00
+UAPI 附加详情	minutely_precip.data[50].precip	0
+UAPI 附加详情	minutely_precip.data[50].type	rain
+UAPI 附加详情	minutely_precip.data[51].time	2026-10-09T11:58:20+08:00
+UAPI 附加详情	minutely_precip.data[51].precip	0
+UAPI 附加详情	minutely_precip.data[51].type	rain
+UAPI 附加详情	minutely_precip.data[52].time	2026-10-09T12:00:20+08:00
+UAPI 附加详情	minutely_precip.data[52].precip	0
+UAPI 附加详情	minutely_precip.data[52].type	rain
+UAPI 附加详情	minutely_precip.data[53].time	2026-10-09T12:02:20+08:00
+UAPI 附加详情	minutely_precip.data[53].precip	0
+UAPI 附加详情	minutely_precip.data[53].type	rain
+UAPI 附加详情	minutely_precip.data[54].time	2026-10-09T12:04:20+08:00
+UAPI 附加详情	minutely_precip.data[54].precip	0
+UAPI 附加详情	minutely_precip.data[54].type	rain
+UAPI 附加详情	minutely_precip.data[55].time	2026-10-09T12:06:20+08:00
+UAPI 附加详情	minutely_precip.data[55].precip	0
+UAPI 附加详情	minutely_precip.data[55].type	rain
+UAPI 附加详情	minutely_precip.data[56].time	2026-10-09T12:08:20+08:00
+UAPI 附加详情	minutely_precip.data[56].precip	0
+UAPI 附加详情	minutely_precip.data[56].type	rain
+UAPI 附加详情	minutely_precip.data[57].time	2026-10-09T12:10:20+08:00
+UAPI 附加详情	minutely_precip.data[57].precip	0
+UAPI 附加详情	minutely_precip.data[57].type	rain
+UAPI 附加详情	minutely_precip.data[58].time	2026-10-09T12:12:20+08:00
+UAPI 附加详情	minutely_precip.data[58].precip	0
+UAPI 附加详情	minutely_precip.data[58].type	rain
+UAPI 附加详情	minutely_precip.data[59].time	2026-10-09T12:14:20+08:00
+UAPI 附加详情	minutely_precip.data[59].precip	0
+UAPI 附加详情	minutely_precip.data[59].type	rain
+UAPI 附加详情	minutely_precip.data[60].time	2026-10-09T12:16:20+08:00
+UAPI 附加详情	minutely_precip.data[60].precip	0
+UAPI 附加详情	minutely_precip.data[60].type	rain
+UAPI 附加详情	minutely_precip.data[61].time	2026-10-09T12:18:20+08:00
+UAPI 附加详情	minutely_precip.data[61].precip	0
+UAPI 附加详情	minutely_precip.data[61].type	rain
+UAPI 附加详情	minutely_precip.data[62].time	2026-10-09T12:20:20+08:00
+UAPI 附加详情	minutely_precip.data[62].precip	0
+UAPI 附加详情	minutely_precip.data[62].type	rain
+UAPI 附加详情	minutely_precip.data[63].time	2026-10-09T12:22:20+08:00
+UAPI 附加详情	minutely_precip.data[63].precip	0
+UAPI 附加详情	minutely_precip.data[63].type	rain
+UAPI 附加详情	minutely_precip.data[64].time	2026-10-09T12:24:20+08:00
+UAPI 附加详情	minutely_precip.data[64].precip	0
+UAPI 附加详情	minutely_precip.data[64].type	rain
+UAPI 附加详情	minutely_precip.data[65].time	2026-10-09T12:26:20+08:00
+UAPI 附加详情	minutely_precip.data[65].precip	0
+UAPI 附加详情	minutely_precip.data[65].type	rain
+UAPI 附加详情	minutely_precip.data[66].time	2026-10-09T12:28:20+08:00
+UAPI 附加详情	minutely_precip.data[66].precip	0
+UAPI 附加详情	minutely_precip.data[66].type	rain
+UAPI 附加详情	minutely_precip.data[67].time	2026-10-09T12:30:20+08:00
+UAPI 附加详情	minutely_precip.data[67].precip	0
+UAPI 附加详情	minutely_precip.data[67].type	rain
+UAPI 附加详情	minutely_precip.data[68].time	2026-10-09T12:32:20+08:00
+UAPI 附加详情	minutely_precip.data[68].precip	0
+UAPI 附加详情	minutely_precip.data[68].type	rain
+UAPI 附加详情	minutely_precip.data[69].time	2026-10-09T12:34:20+08:00
+UAPI 附加详情	minutely_precip.data[69].precip	0
+UAPI 附加详情	minutely_precip.data[69].type	rain
+UAPI 附加详情	minutely_precip.data[70].time	2026-10-09T12:36:20+08:00
+UAPI 附加详情	minutely_precip.data[70].precip	0
+UAPI 附加详情	minutely_precip.data[70].type	rain
+UAPI 附加详情	minutely_precip.data[71].time	2026-10-09T12:38:20+08:00
+UAPI 附加详情	minutely_precip.data[71].precip	0
+UAPI 附加详情	minutely_precip.data[71].type	rain
+UAPI 附加详情	minutely_precip.data[72].time	2026-10-09T12:40:20+08:00
+UAPI 附加详情	minutely_precip.data[72].precip	0
+UAPI 附加详情	minutely_precip.data[72].type	rain
+UAPI 附加详情	minutely_precip.data[73].time	2026-10-09T12:42:20+08:00
+UAPI 附加详情	minutely_precip.data[73].precip	0
+UAPI 附加详情	minutely_precip.data[73].type	rain
+UAPI 附加详情	minutely_precip.data[74].time	2026-10-09T12:44:20+08:00
+UAPI 附加详情	minutely_precip.data[74].precip	0
+UAPI 附加详情	minutely_precip.data[74].type	rain
+UAPI 附加详情	minutely_precip.data[75].time	2026-10-09T12:46:20+08:00
+UAPI 附加详情	minutely_precip.data[75].precip	0
+UAPI 附加详情	minutely_precip.data[75].type	rain
+UAPI 附加详情	minutely_precip.data[76].time	2026-10-09T12:48:20+08:00
+UAPI 附加详情	minutely_precip.data[76].precip	0
+UAPI 附加详情	minutely_precip.data[76].type	rain
+UAPI 附加详情	minutely_precip.data[77].time	2026-10-09T12:50:20+08:00
+UAPI 附加详情	minutely_precip.data[77].precip	0
+UAPI 附加详情	minutely_precip.data[77].type	rain
+UAPI 附加详情	minutely_precip.data[78].time	2026-10-09T12:52:20+08:00
+UAPI 附加详情	minutely_precip.data[78].precip	0
+UAPI 附加详情	minutely_precip.data[78].type	rain
+UAPI 附加详情	minutely_precip.data[79].time	2026-10-09T12:54:20+08:00
+UAPI 附加详情	minutely_precip.data[79].precip	0
+UAPI 附加详情	minutely_precip.data[79].type	rain
+UAPI 附加详情	minutely_precip.data[80].time	2026-10-09T12:56:20+08:00
+UAPI 附加详情	minutely_precip.data[80].precip	0
+UAPI 附加详情	minutely_precip.data[80].type	rain
+UAPI 附加详情	minutely_precip.data[81].time	2026-10-09T12:58:20+08:00
+UAPI 附加详情	minutely_precip.data[81].precip	0
+UAPI 附加详情	minutely_precip.data[81].type	rain
+UAPI 附加详情	minutely_precip.data[82].time	2026-10-09T13:00:20+08:00
+UAPI 附加详情	minutely_precip.data[82].precip	0
+UAPI 附加详情	minutely_precip.data[82].type	rain
+UAPI 附加详情	minutely_precip.data[83].time	2026-10-09T13:02:20+08:00
+UAPI 附加详情	minutely_precip.data[83].precip	0
+UAPI 附加详情	minutely_precip.data[83].type	rain
+UAPI 附加详情	minutely_precip.data[84].time	2026-10-09T13:04:20+08:00
+UAPI 附加详情	minutely_precip.data[84].precip	0
+UAPI 附加详情	minutely_precip.data[84].type	rain
+UAPI 附加详情	minutely_precip.data[85].time	2026-10-09T13:06:20+08:00
+UAPI 附加详情	minutely_precip.data[85].precip	0
+UAPI 附加详情	minutely_precip.data[85].type	rain
+UAPI 附加详情	minutely_precip.data[86].time	2026-10-09T13:08:20+08:00
+UAPI 附加详情	minutely_precip.data[86].precip	0
+UAPI 附加详情	minutely_precip.data[86].type	rain
+UAPI 附加详情	minutely_precip.data[87].time	2026-10-09T13:10:20+08:00
+UAPI 附加详情	minutely_precip.data[87].precip	0
+UAPI 附加详情	minutely_precip.data[87].type	rain
+UAPI 附加详情	minutely_precip.data[88].time	2026-10-09T13:12:20+08:00
+UAPI 附加详情	minutely_precip.data[88].precip	0
+UAPI 附加详情	minutely_precip.data[88].type	rain
+UAPI 附加详情	minutely_precip.data[89].time	2026-10-09T13:14:20+08:00
+UAPI 附加详情	minutely_precip.data[89].precip	0
+UAPI 附加详情	minutely_precip.data[89].type	rain
+UAPI 附加详情	minutely_precip.data[90].time	2026-10-09T13:16:20+08:00
+UAPI 附加详情	minutely_precip.data[90].precip	0
+UAPI 附加详情	minutely_precip.data[90].type	rain
+UAPI 附加详情	minutely_precip.data[91].time	2026-10-09T13:18:20+08:00
+UAPI 附加详情	minutely_precip.data[91].precip	0
+UAPI 附加详情	minutely_precip.data[91].type	rain
+UAPI 附加详情	minutely_precip.data[92].time	2026-10-09T13:20:20+08:00
+UAPI 附加详情	minutely_precip.data[92].precip	0
+UAPI 附加详情	minutely_precip.data[92].type	rain
+UAPI 附加详情	minutely_precip.data[93].time	2026-10-09T13:22:20+08:00
+UAPI 附加详情	minutely_precip.data[93].precip	0
+UAPI 附加详情	minutely_precip.data[93].type	rain
+UAPI 附加详情	minutely_precip.data[94].time	2026-10-09T13:24:20+08:00
+UAPI 附加详情	minutely_precip.data[94].precip	0
+UAPI 附加详情	minutely_precip.data[94].type	rain
+UAPI 附加详情	minutely_precip.data[95].time	2026-10-09T13:26:20+08:00
+UAPI 附加详情	minutely_precip.data[95].precip	0
+UAPI 附加详情	minutely_precip.data[95].type	rain
+UAPI 附加详情	minutely_precip.data[96].time	2026-10-09T13:28:20+08:00
+UAPI 附加详情	minutely_precip.data[96].precip	0
+UAPI 附加详情	minutely_precip.data[96].type	rain
+UAPI 附加详情	minutely_precip.data[97].time	2026-10-09T13:30:20+08:00
+UAPI 附加详情	minutely_precip.data[97].precip	0
+UAPI 附加详情	minutely_precip.data[97].type	rain
+UAPI 附加详情	minutely_precip.data[98].time	2026-10-09T13:32:20+08:00
+UAPI 附加详情	minutely_precip.data[98].precip	0
+UAPI 附加详情	minutely_precip.data[98].type	rain
+UAPI 附加详情	minutely_precip.data[99].time	2026-10-09T13:34:20+08:00
+UAPI 附加详情	minutely_precip.data[99].precip	0
+UAPI 附加详情	minutely_precip.data[99].type	rain
+UAPI 附加详情	minutely_precip.data[100].time	2026-10-09T13:36:20+08:00
+UAPI 附加详情	minutely_precip.data[100].precip	0
+UAPI 附加详情	minutely_precip.data[100].type	rain
+UAPI 附加详情	minutely_precip.data[101].time	2026-10-09T13:38:20+08:00
+UAPI 附加详情	minutely_precip.data[101].precip	0
+UAPI 附加详情	minutely_precip.data[101].type	rain
+UAPI 附加详情	minutely_precip.data[102].time	2026-10-09T13:40:20+08:00
+UAPI 附加详情	minutely_precip.data[102].precip	0
+UAPI 附加详情	minutely_precip.data[102].type	rain
+UAPI 附加详情	minutely_precip.data[103].time	2026-10-09T13:42:20+08:00
+UAPI 附加详情	minutely_precip.data[103].precip	0
+UAPI 附加详情	minutely_precip.data[103].type	rain
+UAPI 附加详情	minutely_precip.data[104].time	2026-10-09T13:44:20+08:00
+UAPI 附加详情	minutely_precip.data[104].precip	0
+UAPI 附加详情	minutely_precip.data[104].type	rain
+UAPI 附加详情	minutely_precip.data[105].time	2026-10-09T13:46:20+08:00
+UAPI 附加详情	minutely_precip.data[105].precip	0
+UAPI 附加详情	minutely_precip.data[105].type	rain
+UAPI 附加详情	minutely_precip.data[106].time	2026-10-09T13:48:20+08:00
+UAPI 附加详情	minutely_precip.data[106].precip	0
+UAPI 附加详情	minutely_precip.data[106].type	rain
+UAPI 附加详情	minutely_precip.data[107].time	2026-10-09T13:50:20+08:00
+UAPI 附加详情	minutely_precip.data[107].precip	0
+UAPI 附加详情	minutely_precip.data[107].type	rain
+UAPI 附加详情	minutely_precip.data[108].time	2026-10-09T13:52:20+08:00
+UAPI 附加详情	minutely_precip.data[108].precip	0
+UAPI 附加详情	minutely_precip.data[108].type	rain
+UAPI 附加详情	minutely_precip.data[109].time	2026-10-09T13:54:20+08:00
+UAPI 附加详情	minutely_precip.data[109].precip	0
+UAPI 附加详情	minutely_precip.data[109].type	rain
+UAPI 附加详情	minutely_precip.data[110].time	2026-10-09T13:56:20+08:00
+UAPI 附加详情	minutely_precip.data[110].precip	0
+UAPI 附加详情	minutely_precip.data[110].type	rain
+UAPI 附加详情	minutely_precip.data[111].time	2026-10-09T13:58:20+08:00
+UAPI 附加详情	minutely_precip.data[111].precip	0
+UAPI 附加详情	minutely_precip.data[111].type	rain
+UAPI 附加详情	minutely_precip.data[112].time	2026-10-09T14:00:20+08:00
+UAPI 附加详情	minutely_precip.data[112].precip	0
+UAPI 附加详情	minutely_precip.data[112].type	rain
+UAPI 附加详情	minutely_precip.data[113].time	2026-10-09T14:02:20+08:00
+UAPI 附加详情	minutely_precip.data[113].precip	0
+UAPI 附加详情	minutely_precip.data[113].type	rain
+UAPI 附加详情	minutely_precip.data[114].time	2026-10-09T14:04:20+08:00
+UAPI 附加详情	minutely_precip.data[114].precip	0
+UAPI 附加详情	minutely_precip.data[114].type	rain
+UAPI 附加详情	minutely_precip.data[115].time	2026-10-09T14:06:20+08:00
+UAPI 附加详情	minutely_precip.data[115].precip	0
+UAPI 附加详情	minutely_precip.data[115].type	rain
+UAPI 附加详情	minutely_precip.data[116].time	2026-10-09T14:08:20+08:00
+UAPI 附加详情	minutely_precip.data[116].precip	0
+UAPI 附加详情	minutely_precip.data[116].type	rain
+UAPI 附加详情	minutely_precip.data[117].time	2026-10-09T14:10:20+08:00
+UAPI 附加详情	minutely_precip.data[117].precip	0
+UAPI 附加详情	minutely_precip.data[117].type	rain
+UAPI 附加详情	minutely_precip.data[118].time	2026-10-09T14:12:20+08:00
+UAPI 附加详情	minutely_precip.data[118].precip	0
+UAPI 附加详情	minutely_precip.data[118].type	rain
+UAPI 附加详情	minutely_precip.data[119].time	2026-10-09T14:14:20+08:00
+UAPI 附加详情	minutely_precip.data[119].precip	0
+UAPI 附加详情	minutely_precip.data[119].type	rain
+UAPI 附加详情	minutely_forecast.summary	未来两小时不会降雨，可以放心出门
+UAPI 附加详情	minutely_forecast.update_time	2026-10-09T10:16:20+08:00
+UAPI 附加详情	minutely_forecast.data[0].time	2026-10-09T10:16:20+08:00
+UAPI 附加详情	minutely_forecast.data[0].precip	0
+UAPI 附加详情	minutely_forecast.data[0].type	rain
+UAPI 附加详情	minutely_forecast.data[1].time	2026-10-09T10:18:20+08:00
+UAPI 附加详情	minutely_forecast.data[1].precip	0
+UAPI 附加详情	minutely_forecast.data[1].type	rain
+UAPI 附加详情	minutely_forecast.data[2].time	2026-10-09T10:20:20+08:00
+UAPI 附加详情	minutely_forecast.data[2].precip	0
+UAPI 附加详情	minutely_forecast.data[2].type	rain
+UAPI 附加详情	minutely_forecast.data[3].time	2026-10-09T10:22:20+08:00
+UAPI 附加详情	minutely_forecast.data[3].precip	0
+UAPI 附加详情	minutely_forecast.data[3].type	rain
+UAPI 附加详情	minutely_forecast.data[4].time	2026-10-09T10:24:20+08:00
+UAPI 附加详情	minutely_forecast.data[4].precip	0
+UAPI 附加详情	minutely_forecast.data[4].type	rain
+UAPI 附加详情	minutely_forecast.data[5].time	2026-10-09T10:26:20+08:00
+UAPI 附加详情	minutely_forecast.data[5].precip	0
+UAPI 附加详情	minutely_forecast.data[5].type	rain
+UAPI 附加详情	minutely_forecast.data[6].time	2026-10-09T10:28:20+08:00
+UAPI 附加详情	minutely_forecast.data[6].precip	0
+UAPI 附加详情	minutely_forecast.data[6].type	rain
+UAPI 附加详情	minutely_forecast.data[7].time	2026-10-09T10:30:20+08:00
+UAPI 附加详情	minutely_forecast.data[7].precip	0
+UAPI 附加详情	minutely_forecast.data[7].type	rain
+UAPI 附加详情	minutely_forecast.data[8].time	2026-10-09T10:32:20+08:00
+UAPI 附加详情	minutely_forecast.data[8].precip	0
+UAPI 附加详情	minutely_forecast.data[8].type	rain
+UAPI 附加详情	minutely_forecast.data[9].time	2026-10-09T10:34:20+08:00
+UAPI 附加详情	minutely_forecast.data[9].precip	0
+UAPI 附加详情	minutely_forecast.data[9].type	rain
+UAPI 附加详情	minutely_forecast.data[10].time	2026-10-09T10:36:20+08:00
+UAPI 附加详情	minutely_forecast.data[10].precip	0
+UAPI 附加详情	minutely_forecast.data[10].type	rain
+UAPI 附加详情	minutely_forecast.data[11].time	2026-10-09T10:38:20+08:00
+UAPI 附加详情	minutely_forecast.data[11].precip	0
+UAPI 附加详情	minutely_forecast.data[11].type	rain
+UAPI 附加详情	minutely_forecast.data[12].time	2026-10-09T10:40:20+08:00
+UAPI 附加详情	minutely_forecast.data[12].precip	0
+UAPI 附加详情	minutely_forecast.data[12].type	rain
+UAPI 附加详情	minutely_forecast.data[13].time	2026-10-09T10:42:20+08:00
+UAPI 附加详情	minutely_forecast.data[13].precip	0
+UAPI 附加详情	minutely_forecast.data[13].type	rain
+UAPI 附加详情	minutely_forecast.data[14].time	2026-10-09T10:44:20+08:00
+UAPI 附加详情	minutely_forecast.data[14].precip	0
+UAPI 附加详情	minutely_forecast.data[14].type	rain
+UAPI 附加详情	minutely_forecast.data[15].time	2026-10-09T10:46:20+08:00
+UAPI 附加详情	minutely_forecast.data[15].precip	0
+UAPI 附加详情	minutely_forecast.data[15].type	rain
+UAPI 附加详情	minutely_forecast.data[16].time	2026-10-09T10:48:20+08:00
+UAPI 附加详情	minutely_forecast.data[16].precip	0
+UAPI 附加详情	minutely_forecast.data[16].type	rain
+UAPI 附加详情	minutely_forecast.data[17].time	2026-10-09T10:50:20+08:00
+UAPI 附加详情	minutely_forecast.data[17].precip	0
+UAPI 附加详情	minutely_forecast.data[17].type	rain
+UAPI 附加详情	minutely_forecast.data[18].time	2026-10-09T10:52:20+08:00
+UAPI 附加详情	minutely_forecast.data[18].precip	0
+UAPI 附加详情	minutely_forecast.data[18].type	rain
+UAPI 附加详情	minutely_forecast.data[19].time	2026-10-09T10:54:20+08:00
+UAPI 附加详情	minutely_forecast.data[19].precip	0
+UAPI 附加详情	minutely_forecast.data[19].type	rain
+UAPI 附加详情	minutely_forecast.data[20].time	2026-10-09T10:56:20+08:00
+UAPI 附加详情	minutely_forecast.data[20].precip	0
+UAPI 附加详情	minutely_forecast.data[20].type	rain
+UAPI 附加详情	minutely_forecast.data[21].time	2026-10-09T10:58:20+08:00
+UAPI 附加详情	minutely_forecast.data[21].precip	0
+UAPI 附加详情	minutely_forecast.data[21].type	rain
+UAPI 附加详情	minutely_forecast.data[22].time	2026-10-09T11:00:20+08:00
+UAPI 附加详情	minutely_forecast.data[22].precip	0
+UAPI 附加详情	minutely_forecast.data[22].type	rain
+UAPI 附加详情	minutely_forecast.data[23].time	2026-10-09T11:02:20+08:00
+UAPI 附加详情	minutely_forecast.data[23].precip	0
+UAPI 附加详情	minutely_forecast.data[23].type	rain
+UAPI 附加详情	minutely_forecast.data[24].time	2026-10-09T11:04:20+08:00
+UAPI 附加详情	minutely_forecast.data[24].precip	0
+UAPI 附加详情	minutely_forecast.data[24].type	rain
+UAPI 附加详情	minutely_forecast.data[25].time	2026-10-09T11:06:20+08:00
+UAPI 附加详情	minutely_forecast.data[25].precip	0
+UAPI 附加详情	minutely_forecast.data[25].type	rain
+UAPI 附加详情	minutely_forecast.data[26].time	2026-10-09T11:08:20+08:00
+UAPI 附加详情	minutely_forecast.data[26].precip	0
+UAPI 附加详情	minutely_forecast.data[26].type	rain
+UAPI 附加详情	minutely_forecast.data[27].time	2026-10-09T11:10:20+08:00
+UAPI 附加详情	minutely_forecast.data[27].precip	0
+UAPI 附加详情	minutely_forecast.data[27].type	rain
+UAPI 附加详情	minutely_forecast.data[28].time	2026-10-09T11:12:20+08:00
+UAPI 附加详情	minutely_forecast.data[28].precip	0
+UAPI 附加详情	minutely_forecast.data[28].type	rain
+UAPI 附加详情	minutely_forecast.data[29].time	2026-10-09T11:14:20+08:00
+UAPI 附加详情	minutely_forecast.data[29].precip	0
+UAPI 附加详情	minutely_forecast.data[29].type	rain
+UAPI 附加详情	minutely_forecast.data[30].time	2026-10-09T11:16:20+08:00
+UAPI 附加详情	minutely_forecast.data[30].precip	0
+UAPI 附加详情	minutely_forecast.data[30].type	rain
+UAPI 附加详情	minutely_forecast.data[31].time	2026-10-09T11:18:20+08:00
+UAPI 附加详情	minutely_forecast.data[31].precip	0
+UAPI 附加详情	minutely_forecast.data[31].type	rain
+UAPI 附加详情	minutely_forecast.data[32].time	2026-10-09T11:20:20+08:00
+UAPI 附加详情	minutely_forecast.data[32].precip	0
+UAPI 附加详情	minutely_forecast.data[32].type	rain
+UAPI 附加详情	minutely_forecast.data[33].time	2026-10-09T11:22:20+08:00
+UAPI 附加详情	minutely_forecast.data[33].precip	0
+UAPI 附加详情	minutely_forecast.data[33].type	rain
+UAPI 附加详情	minutely_forecast.data[34].time	2026-10-09T11:24:20+08:00
+UAPI 附加详情	minutely_forecast.data[34].precip	0
+UAPI 附加详情	minutely_forecast.data[34].type	rain
+UAPI 附加详情	minutely_forecast.data[35].time	2026-10-09T11:26:20+08:00
+UAPI 附加详情	minutely_forecast.data[35].precip	0
+UAPI 附加详情	minutely_forecast.data[35].type	rain
+UAPI 附加详情	minutely_forecast.data[36].time	2026-10-09T11:28:20+08:00
+UAPI 附加详情	minutely_forecast.data[36].precip	0
+UAPI 附加详情	minutely_forecast.data[36].type	rain
+UAPI 附加详情	minutely_forecast.data[37].time	2026-10-09T11:30:20+08:00
+UAPI 附加详情	minutely_forecast.data[37].precip	0
+UAPI 附加详情	minutely_forecast.data[37].type	rain
+UAPI 附加详情	minutely_forecast.data[38].time	2026-10-09T11:32:20+08:00
+UAPI 附加详情	minutely_forecast.data[38].precip	0
+UAPI 附加详情	minutely_forecast.data[38].type	rain
+UAPI 附加详情	minutely_forecast.data[39].time	2026-10-09T11:34:20+08:00
+UAPI 附加详情	minutely_forecast.data[39].precip	0
+UAPI 附加详情	minutely_forecast.data[39].type	rain
+UAPI 附加详情	minutely_forecast.data[40].time	2026-10-09T11:36:20+08:00
+UAPI 附加详情	minutely_forecast.data[40].precip	0
+UAPI 附加详情	minutely_forecast.data[40].type	rain
+UAPI 附加详情	minutely_forecast.data[41].time	2026-10-09T11:38:20+08:00
+UAPI 附加详情	minutely_forecast.data[41].precip	0
+UAPI 附加详情	minutely_forecast.data[41].type	rain
+UAPI 附加详情	minutely_forecast.data[42].time	2026-10-09T11:40:20+08:00
+UAPI 附加详情	minutely_forecast.data[42].precip	0
+UAPI 附加详情	minutely_forecast.data[42].type	rain
+UAPI 附加详情	minutely_forecast.data[43].time	2026-10-09T11:42:20+08:00
+UAPI 附加详情	minutely_forecast.data[43].precip	0
+UAPI 附加详情	minutely_forecast.data[43].type	rain
+UAPI 附加详情	minutely_forecast.data[44].time	2026-10-09T11:44:20+08:00
+UAPI 附加详情	minutely_forecast.data[44].precip	0
+UAPI 附加详情	minutely_forecast.data[44].type	rain
+UAPI 附加详情	minutely_forecast.data[45].time	2026-10-09T11:46:20+08:00
+UAPI 附加详情	minutely_forecast.data[45].precip	0
+UAPI 附加详情	minutely_forecast.data[45].type	rain
+UAPI 附加详情	minutely_forecast.data[46].time	2026-10-09T11:48:20+08:00
+UAPI 附加详情	minutely_forecast.data[46].precip	0
+UAPI 附加详情	minutely_forecast.data[46].type	rain
+UAPI 附加详情	minutely_forecast.data[47].time	2026-10-09T11:50:20+08:00
+UAPI 附加详情	minutely_forecast.data[47].precip	0
+UAPI 附加详情	minutely_forecast.data[47].type	rain
+UAPI 附加详情	minutely_forecast.data[48].time	2026-10-09T11:52:20+08:00
+UAPI 附加详情	minutely_forecast.data[48].precip	0
+UAPI 附加详情	minutely_forecast.data[48].type	rain
+UAPI 附加详情	minutely_forecast.data[49].time	2026-10-09T11:54:20+08:00
+UAPI 附加详情	minutely_forecast.data[49].precip	0
+UAPI 附加详情	minutely_forecast.data[49].type	rain
+UAPI 附加详情	minutely_forecast.data[50].time	2026-10-09T11:56:20+08:00
+UAPI 附加详情	minutely_forecast.data[50].precip	0
+UAPI 附加详情	minutely_forecast.data[50].type	rain
+UAPI 附加详情	minutely_forecast.data[51].time	2026-10-09T11:58:20+08:00
+UAPI 附加详情	minutely_forecast.data[51].precip	0
+UAPI 附加详情	minutely_forecast.data[51].type	rain
+UAPI 附加详情	minutely_forecast.data[52].time	2026-10-09T12:00:20+08:00
+UAPI 附加详情	minutely_forecast.data[52].precip	0
+UAPI 附加详情	minutely_forecast.data[52].type	rain
+UAPI 附加详情	minutely_forecast.data[53].time	2026-10-09T12:02:20+08:00
+UAPI 附加详情	minutely_forecast.data[53].precip	0
+UAPI 附加详情	minutely_forecast.data[53].type	rain
+UAPI 附加详情	minutely_forecast.data[54].time	2026-10-09T12:04:20+08:00
+UAPI 附加详情	minutely_forecast.data[54].precip	0
+UAPI 附加详情	minutely_forecast.data[54].type	rain
+UAPI 附加详情	minutely_forecast.data[55].time	2026-10-09T12:06:20+08:00
+UAPI 附加详情	minutely_forecast.data[55].precip	0
+UAPI 附加详情	minutely_forecast.data[55].type	rain
+UAPI 附加详情	minutely_forecast.data[56].time	2026-10-09T12:08:20+08:00
+UAPI 附加详情	minutely_forecast.data[56].precip	0
+UAPI 附加详情	minutely_forecast.data[56].type	rain
+UAPI 附加详情	minutely_forecast.data[57].time	2026-10-09T12:10:20+08:00
+UAPI 附加详情	minutely_forecast.data[57].precip	0
+UAPI 附加详情	minutely_forecast.data[57].type	rain
+UAPI 附加详情	minutely_forecast.data[58].time	2026-10-09T12:12:20+08:00
+UAPI 附加详情	minutely_forecast.data[58].precip	0
+UAPI 附加详情	minutely_forecast.data[58].type	rain
+UAPI 附加详情	minutely_forecast.data[59].time	2026-10-09T12:14:20+08:00
+UAPI 附加详情	minutely_forecast.data[59].precip	0
+UAPI 附加详情	minutely_forecast.data[59].type	rain
+UAPI 附加详情	minutely_forecast.data[60].time	2026-10-09T12:16:20+08:00
+UAPI 附加详情	minutely_forecast.data[60].precip	0
+UAPI 附加详情	minutely_forecast.data[60].type	rain
+UAPI 附加详情	minutely_forecast.data[61].time	2026-10-09T12:18:20+08:00
+UAPI 附加详情	minutely_forecast.data[61].precip	0
+UAPI 附加详情	minutely_forecast.data[61].type	rain
+UAPI 附加详情	minutely_forecast.data[62].time	2026-10-09T12:20:20+08:00
+UAPI 附加详情	minutely_forecast.data[62].precip	0
+UAPI 附加详情	minutely_forecast.data[62].type	rain
+UAPI 附加详情	minutely_forecast.data[63].time	2026-10-09T12:22:20+08:00
+UAPI 附加详情	minutely_forecast.data[63].precip	0
+UAPI 附加详情	minutely_forecast.data[63].type	rain
+UAPI 附加详情	minutely_forecast.data[64].time	2026-10-09T12:24:20+08:00
+UAPI 附加详情	minutely_forecast.data[64].precip	0
+UAPI 附加详情	minutely_forecast.data[64].type	rain
+UAPI 附加详情	minutely_forecast.data[65].time	2026-10-09T12:26:20+08:00
+UAPI 附加详情	minutely_forecast.data[65].precip	0
+UAPI 附加详情	minutely_forecast.data[65].type	rain
+UAPI 附加详情	minutely_forecast.data[66].time	2026-10-09T12:28:20+08:00
+UAPI 附加详情	minutely_forecast.data[66].precip	0
+UAPI 附加详情	minutely_forecast.data[66].type	rain
+UAPI 附加详情	minutely_forecast.data[67].time	2026-10-09T12:30:20+08:00
+UAPI 附加详情	minutely_forecast.data[67].precip	0
+UAPI 附加详情	minutely_forecast.data[67].type	rain
+UAPI 附加详情	minutely_forecast.data[68].time	2026-10-09T12:32:20+08:00
+UAPI 附加详情	minutely_forecast.data[68].precip	0
+UAPI 附加详情	minutely_forecast.data[68].type	rain
+UAPI 附加详情	minutely_forecast.data[69].time	2026-10-09T12:34:20+08:00
+UAPI 附加详情	minutely_forecast.data[69].precip	0
+UAPI 附加详情	minutely_forecast.data[69].type	rain
+UAPI 附加详情	minutely_forecast.data[70].time	2026-10-09T12:36:20+08:00
+UAPI 附加详情	minutely_forecast.data[70].precip	0
+UAPI 附加详情	minutely_forecast.data[70].type	rain
+UAPI 附加详情	minutely_forecast.data[71].time	2026-10-09T12:38:20+08:00
+UAPI 附加详情	minutely_forecast.data[71].precip	0
+UAPI 附加详情	minutely_forecast.data[71].type	rain
+UAPI 附加详情	minutely_forecast.data[72].time	2026-10-09T12:40:20+08:00
+UAPI 附加详情	minutely_forecast.data[72].precip	0
+UAPI 附加详情	minutely_forecast.data[72].type	rain
+UAPI 附加详情	minutely_forecast.data[73].time	2026-10-09T12:42:20+08:00
+UAPI 附加详情	minutely_forecast.data[73].precip	0
+UAPI 附加详情	minutely_forecast.data[73].type	rain
+UAPI 附加详情	minutely_forecast.data[74].time	2026-10-09T12:44:20+08:00
+UAPI 附加详情	minutely_forecast.data[74].precip	0
+UAPI 附加详情	minutely_forecast.data[74].type	rain
+UAPI 附加详情	minutely_forecast.data[75].time	2026-10-09T12:46:20+08:00
+UAPI 附加详情	minutely_forecast.data[75].precip	0
+UAPI 附加详情	minutely_forecast.data[75].type	rain
+UAPI 附加详情	minutely_forecast.data[76].time	2026-10-09T12:48:20+08:00
+UAPI 附加详情	minutely_forecast.data[76].precip	0
+UAPI 附加详情	minutely_forecast.data[76].type	rain
+UAPI 附加详情	minutely_forecast.data[77].time	2026-10-09T12:50:20+08:00
+UAPI 附加详情	minutely_forecast.data[77].precip	0
+UAPI 附加详情	minutely_forecast.data[77].type	rain
+UAPI 附加详情	minutely_forecast.data[78].time	2026-10-09T12:52:20+08:00
+UAPI 附加详情	minutely_forecast.data[78].precip	0
+UAPI 附加详情	minutely_forecast.data[78].type	rain
+UAPI 附加详情	minutely_forecast.data[79].time	2026-10-09T12:54:20+08:00
+UAPI 附加详情	minutely_forecast.data[79].precip	0
+UAPI 附加详情	minutely_forecast.data[79].type	rain
+UAPI 附加详情	minutely_forecast.data[80].time	2026-10-09T12:56:20+08:00
+UAPI 附加详情	minutely_forecast.data[80].precip	0
+UAPI 附加详情	minutely_forecast.data[80].type	rain
+UAPI 附加详情	minutely_forecast.data[81].time	2026-10-09T12:58:20+08:00
+UAPI 附加详情	minutely_forecast.data[81].precip	0
+UAPI 附加详情	minutely_forecast.data[81].type	rain
+UAPI 附加详情	minutely_forecast.data[82].time	2026-10-09T13:00:20+08:00
+UAPI 附加详情	minutely_forecast.data[82].precip	0
+UAPI 附加详情	minutely_forecast.data[82].type	rain
+UAPI 附加详情	minutely_forecast.data[83].time	2026-10-09T13:02:20+08:00
+UAPI 附加详情	minutely_forecast.data[83].precip	0
+UAPI 附加详情	minutely_forecast.data[83].type	rain
+UAPI 附加详情	minutely_forecast.data[84].time	2026-10-09T13:04:20+08:00
+UAPI 附加详情	minutely_forecast.data[84].precip	0
+UAPI 附加详情	minutely_forecast.data[84].type	rain
+UAPI 附加详情	minutely_forecast.data[85].time	2026-10-09T13:06:20+08:00
+UAPI 附加详情	minutely_forecast.data[85].precip	0
+UAPI 附加详情	minutely_forecast.data[85].type	rain
+UAPI 附加详情	minutely_forecast.data[86].time	2026-10-09T13:08:20+08:00
+UAPI 附加详情	minutely_forecast.data[86].precip	0
+UAPI 附加详情	minutely_forecast.data[86].type	rain
+UAPI 附加详情	minutely_forecast.data[87].time	2026-10-09T13:10:20+08:00
+UAPI 附加详情	minutely_forecast.data[87].precip	0
+UAPI 附加详情	minutely_forecast.data[87].type	rain
+UAPI 附加详情	minutely_forecast.data[88].time	2026-10-09T13:12:20+08:00
+UAPI 附加详情	minutely_forecast.data[88].precip	0
+UAPI 附加详情	minutely_forecast.data[88].type	rain
+UAPI 附加详情	minutely_forecast.data[89].time	2026-10-09T13:14:20+08:00
+UAPI 附加详情	minutely_forecast.data[89].precip	0
+UAPI 附加详情	minutely_forecast.data[89].type	rain
+UAPI 附加详情	minutely_forecast.data[90].time	2026-10-09T13:16:20+08:00
+UAPI 附加详情	minutely_forecast.data[90].precip	0
+UAPI 附加详情	minutely_forecast.data[90].type	rain
+UAPI 附加详情	minutely_forecast.data[91].time	2026-10-09T13:18:20+08:00
+UAPI 附加详情	minutely_forecast.data[91].precip	0
+UAPI 附加详情	minutely_forecast.data[91].type	rain
+UAPI 附加详情	minutely_forecast.data[92].time	2026-10-09T13:20:20+08:00
+UAPI 附加详情	minutely_forecast.data[92].precip	0
+UAPI 附加详情	minutely_forecast.data[92].type	rain
+UAPI 附加详情	minutely_forecast.data[93].time	2026-10-09T13:22:20+08:00
+UAPI 附加详情	minutely_forecast.data[93].precip	0
+UAPI 附加详情	minutely_forecast.data[93].type	rain
+UAPI 附加详情	minutely_forecast.data[94].time	2026-10-09T13:24:20+08:00
+UAPI 附加详情	minutely_forecast.data[94].precip	0
+UAPI 附加详情	minutely_forecast.data[94].type	rain
+UAPI 附加详情	minutely_forecast.data[95].time	2026-10-09T13:26:20+08:00
+UAPI 附加详情	minutely_forecast.data[95].precip	0
+UAPI 附加详情	minutely_forecast.data[95].type	rain
+UAPI 附加详情	minutely_forecast.data[96].time	2026-10-09T13:28:20+08:00
+UAPI 附加详情	minutely_forecast.data[96].precip	0
+UAPI 附加详情	minutely_forecast.data[96].type	rain
+UAPI 附加详情	minutely_forecast.data[97].time	2026-10-09T13:30:20+08:00
+UAPI 附加详情	minutely_forecast.data[97].precip	0
+UAPI 附加详情	minutely_forecast.data[97].type	rain
+UAPI 附加详情	minutely_forecast.data[98].time	2026-10-09T13:32:20+08:00
+UAPI 附加详情	minutely_forecast.data[98].precip	0
+UAPI 附加详情	minutely_forecast.data[98].type	rain
+UAPI 附加详情	minutely_forecast.data[99].time	2026-10-09T13:34:20+08:00
+UAPI 附加详情	minutely_forecast.data[99].precip	0
+UAPI 附加详情	minutely_forecast.data[99].type	rain
+UAPI 附加详情	minutely_forecast.data[100].time	2026-10-09T13:36:20+08:00
+UAPI 附加详情	minutely_forecast.data[100].precip	0
+UAPI 附加详情	minutely_forecast.data[100].type	rain
+UAPI 附加详情	minutely_forecast.data[101].time	2026-10-09T13:38:20+08:00
+UAPI 附加详情	minutely_forecast.data[101].precip	0
+UAPI 附加详情	minutely_forecast.data[101].type	rain
+UAPI 附加详情	minutely_forecast.data[102].time	2026-10-09T13:40:20+08:00
+UAPI 附加详情	minutely_forecast.data[102].precip	0
+UAPI 附加详情	minutely_forecast.data[102].type	rain
+UAPI 附加详情	minutely_forecast.data[103].time	2026-10-09T13:42:20+08:00
+UAPI 附加详情	minutely_forecast.data[103].precip	0
+UAPI 附加详情	minutely_forecast.data[103].type	rain
+UAPI 附加详情	minutely_forecast.data[104].time	2026-10-09T13:44:20+08:00
+UAPI 附加详情	minutely_forecast.data[104].precip	0
+UAPI 附加详情	minutely_forecast.data[104].type	rain
+UAPI 附加详情	minutely_forecast.data[105].time	2026-10-09T13:46:20+08:00
+UAPI 附加详情	minutely_forecast.data[105].precip	0
+UAPI 附加详情	minutely_forecast.data[105].type	rain
+UAPI 附加详情	minutely_forecast.data[106].time	2026-10-09T13:48:20+08:00
+UAPI 附加详情	minutely_forecast.data[106].precip	0
+UAPI 附加详情	minutely_forecast.data[106].type	rain
+UAPI 附加详情	minutely_forecast.data[107].time	2026-10-09T13:50:20+08:00
+UAPI 附加详情	minutely_forecast.data[107].precip	0
+UAPI 附加详情	minutely_forecast.data[107].type	rain
+UAPI 附加详情	minutely_forecast.data[108].time	2026-10-09T13:52:20+08:00
+UAPI 附加详情	minutely_forecast.data[108].precip	0
+UAPI 附加详情	minutely_forecast.data[108].type	rain
+UAPI 附加详情	minutely_forecast.data[109].time	2026-10-09T13:54:20+08:00
+UAPI 附加详情	minutely_forecast.data[109].precip	0
+UAPI 附加详情	minutely_forecast.data[109].type	rain
+UAPI 附加详情	minutely_forecast.data[110].time	2026-10-09T13:56:20+08:00
+UAPI 附加详情	minutely_forecast.data[110].precip	0
+UAPI 附加详情	minutely_forecast.data[110].type	rain
+UAPI 附加详情	minutely_forecast.data[111].time	2026-10-09T13:58:20+08:00
+UAPI 附加详情	minutely_forecast.data[111].precip	0
+UAPI 附加详情	minutely_forecast.data[111].type	rain
+UAPI 附加详情	minutely_forecast.data[112].time	2026-10-09T14:00:20+08:00
+UAPI 附加详情	minutely_forecast.data[112].precip	0
+UAPI 附加详情	minutely_forecast.data[112].type	rain
+UAPI 附加详情	minutely_forecast.data[113].time	2026-10-09T14:02:20+08:00
+UAPI 附加详情	minutely_forecast.data[113].precip	0
+UAPI 附加详情	minutely_forecast.data[113].type	rain
+UAPI 附加详情	minutely_forecast.data[114].time	2026-10-09T14:04:20+08:00
+UAPI 附加详情	minutely_forecast.data[114].precip	0
+UAPI 附加详情	minutely_forecast.data[114].type	rain
+UAPI 附加详情	minutely_forecast.data[115].time	2026-10-09T14:06:20+08:00
+UAPI 附加详情	minutely_forecast.data[115].precip	0
+UAPI 附加详情	minutely_forecast.data[115].type	rain
+UAPI 附加详情	minutely_forecast.data[116].time	2026-10-09T14:08:20+08:00
+UAPI 附加详情	minutely_forecast.data[116].precip	0
+UAPI 附加详情	minutely_forecast.data[116].type	rain
+UAPI 附加详情	minutely_forecast.data[117].time	2026-10-09T14:10:20+08:00
+UAPI 附加详情	minutely_forecast.data[117].precip	0
+UAPI 附加详情	minutely_forecast.data[117].type	rain
+UAPI 附加详情	minutely_forecast.data[118].time	2026-10-09T14:12:20+08:00
+UAPI 附加详情	minutely_forecast.data[118].precip	0
+UAPI 附加详情	minutely_forecast.data[118].type	rain
+UAPI 附加详情	minutely_forecast.data[119].time	2026-10-09T14:14:20+08:00
+UAPI 附加详情	minutely_forecast.data[119].precip	0
+UAPI 附加详情	minutely_forecast.data[119].type	rain

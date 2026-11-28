@@ -1,0 +1,32 @@
+# ---- 构建产物 ----
+bin/
+obj/
+*.pdb
+WeatherTool.exe
+WeatherTool.updated.exe
+tests/WeatherTool.Tests.exe
+*.zip
+
+# ---- 本地目录（历史备份、旧版工程、发布目录）----
+backups/
+legacy/
+publish/
+.vs/
+
+# ---- 编辑器 / 系统文件 ----
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+
+# ---- 开发过程文件 ----
+tests/layout-*.png
+tests/test-results*.txt
+tests/patch_*.py
+tests/final_*.py
+tests/verify_xlsx.py
+*.log
+
+# ---- 旧版工程与编辑器配置 ----
+WeatherTool.legacy.csproj.txt
+.vscode/
